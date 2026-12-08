@@ -39,12 +39,12 @@ This repository includes the complete code for the experiments and plot generati
 
 Àlex Miranda-Pascual, Felix Morsbach, Javier Parra-Arnau, and Thorsten Strufe. *The Privacy–Utility–Trust Tradeoff in Differential Privacy under Distributed Curators with Probabilistic Parallel Composition*. In: Proceedings of Privacy Enhancing Technologies (PoPETs 2027.2).
 
-This artifact is available at **ADD LINK TO GITHUB**.
+This artifact is available at [our GitHub repository](https://github.com/kit-ps/Probabilistic-Parallel-Composition).
 
 The repository is divided into two experiments (each contained into their specific folder): 
-- **E1** *Privacy Profiles*: This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
-   - Executing `GenerateComparison.py` will generate the plots for Figure 2 and 3 (and Figures 5 to 13 in the appendix).
-- **E2** *Utility Experiments*: This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
+- **E1** *Plots of the Privacy Profiles and Comparison with the State of the Art*: This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
+   - Executing `main.py` will generate the plots for Figure 2 and 3 (and Figures 5 to 13 in the appendix).
+- **E2** *Evaluation on the Privacy–Utility–Trust Tradeoff*: This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
    - The code is split into multiple stages, where each later stage takes as input the output of the previous stage.
    - The first stage precomputes the privacy parameters required for the later stages and actual experiments. 
       - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian prob-parallel cases. 
@@ -57,7 +57,7 @@ The repository is divided into two experiments (each contained into their specif
       - Given we repeat each query 100 times, we also provide the results we used in our production run and as input for the plots in the paper as `results/*.csv`. Please note that recalculating the results for 100 iterations also will take time, especially for the Texas dataset it can easily require multiple hours. 
    - The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. We also provide each figure from our paper/experiment in `/fig` for your convenience.
 
-Perhaps we should more these bullet points below.
+Perhaps we should move these bullet points below.
 
 ### Security/Privacy Issues and Ethical Concerns (Required for all badges)
 
@@ -105,7 +105,7 @@ Replace this with the following:
 
 I've just copied what i had for USENIX. I guess a few things change
 
-We ran our experiments on a server equipped with an AMD EPYC 7702P 64-Core Processor. We note that approximately 1.7\,GB of RAM is sufficient to run our code. Experiment **E1** is parallelized, and the default number of processes corresponds to the number of CPU cores on the user's machine. This number can be modified in the `config.py` file. We ran our experiments with a parallelization with 120 cores.
+We ran our experiments on a server equipped with an AMD EPYC 7702P 64-Core Processor. We note that approximately 1.7\,GB of RAM is sufficient to run our code. Experiment **E1** is parallelized with 30 cores.
 
 ### Software Requirements (Required for Functional and Reproduced badges)
 
@@ -162,18 +162,6 @@ We use three databases in Experiment **E2** (Experiment **E1** does not use data
 - The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census (http://www.census.gov/DES/www/welcome.html) for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al. [^6]. 
 - The Texas100X database is originally released by the Texas Department of State Health Services (DSHS). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can also be [downloaded already preprocessed](https://drive.google.com/drive/folders/1nDDr8OWRaliIrUZcZ-0I8sEB2WqAXdKZ).
 
-#### References
-
-[^1]: L. Chua et al., “Balls-and-Bins sampling for DP-SGD,” in Proceedings of The 28th International Conference on Artificial Intelligence and Statistics, PMLR, Apr. 2025, pp. 946–954. Accessed: Apr. 14, 2026. [Online]. Available: https://proceedings.mlr.press/v258/chua25a.html
-[^2]: M. Shenfeld and V. Feldman, “Privacy amplification by random allocation,” in Advances in Neural Information Processing Systems, Curran Associates, Inc., 2025, pp. 96188–96230. doi: 10.52202/085713-3215.
-[^3]: V. Feldman and M. Shenfeld, “Efficient privacy loss accounting for subsampling and random allocation,” Jul. 06, 2026, arXiv: arXiv:2602.17284. doi: 10.48550/arXiv.2602.17284.
-[^4]: S. P. Liew, S. Hasegawa, and T. Takahashi, “Privacy amplification via shuffled check-ins,” Jul. 04, 2023, arXiv: arXiv:2206.03151. doi: 10.48550/arXiv.2206.03151.
-[^5]: B. Becker and R. Kohavi, “Adult”. UCI Machine Learning Repository, 1996. doi: 10.24432/C5XW20.
-[^6]: R. Brand, J. Domingo-Ferrer, and J. M. Mateo-Sanz, 
-“Reference data sets to test and compare SDC methods for protection of numerical microdata”, 
-Tech. Rep. European project IST-2000-25069 CASC, Apr. 2002. [Online]. 
-Available: https://research.cbs.nl/casc/CASCrefmicrodata.pdf
-
 ### Estimated Time and Storage Consumption (Required for Functional and Reproduced badges)
 
 Replace the following with estimated values for:
@@ -190,7 +178,7 @@ providing experiments with reduced scale, especially for the "Functional" badge.
 
 ------------
 
-Running Experiment **E1** takes XXXX compute hours with the default parameters and 64 cores in the parallelization. All plots and CSV files are obtained directly from running the main.py file.
+Running Experiment **E1** takes XXXX compute hours with the default parameters and 30 cores in the parallelization. All plots and CSV files are obtained directly from running the main.py file.
 
 Running Experiment **E2** takes XXXX computes hours... (and human hours).
 
@@ -224,7 +212,7 @@ https://github.com/PoPETS-AEC/example-docker-python-pip/tree/main
 
 -------------
 
-The repository can be accessed at **ADD LINK TO GITHUB**. 
+The repository can be accessed at [our GitHub repository](https://github.com/kit-ps/Probabilistic-Parallel-Composition). 
 
 
 ### Set Up the Environment (Required for Functional and Reproduced badges)
@@ -308,20 +296,20 @@ that support this result/claim. See example below.
 
 These results correspond to those of Experiment **E1**.
 
-Section 4.3 provides the plots of the privacy profile of the probabilistic parallel composition of Laplace and Gaussian mechanisms according to the importance sampling approximation method described in the section. We provide approximations of the privacy profile $\delta^{\mathcal{U}}_{\mathcal{M}\circ\Pi}(\varepsilon)$ given $\varepsilon$, the number of mechanisms $k$ and the noise parameter, $\sigma_i$ for the composition of Gaussian mechanisms and $b_i$ for composition of Laplace mechanisms. We test both equal noise parameters (i.e., $\sigma_1=\dots=\sigma_k$) and unequal noise parameters (in this case, $\sigma_i=i\sigma$ for a given $\sigma$ for all $i\in[k]$). We select $500\,000$ Monte Carlo samples for our approximation. While we can compute the privacy profile with high precision in most cases, we acknowledge in the paper the limitations from our approximation method: For example, at $k=100$ and $\sigma=1$, the computed privacy profile suffers from a catastrophic failure for $\varepsilon=2$. 
+Section 4.3 provides the plots of the privacy profile of the probabilistic parallel composition of Laplace and Gaussian mechanisms according to the importance sampling approximation method described in the section. We provide approximations of the privacy profile $\delta^{\mathcal{U}}\sb{\mathcal{M}\circ\Pi}(\varepsilon)$ given $\varepsilon$, the number of mechanisms $k$ and the noise parameter, $\sigma_i$ for the composition of Gaussian mechanisms and $b_i$ for composition of Laplace mechanisms. We test both equal noise parameters (i.e., $\sigma_1=\dots=\sigma_k$) and unequal noise parameters (in this case, $\sigma_i=i\sigma$ for a given $\sigma$ for all $i\in[k]$). We select $500\,000$ Monte Carlo samples for our approximation. While we can compute the privacy profile with high precision in most cases, we acknowledge in the paper the limitations from our approximation method: For example, at $k=100$ and $\sigma=1$, the computed privacy profile suffers from a catastrophic failure for $\varepsilon=2$. 
 
 In addition, we compare the case of equal Gaussian mechanisms with the state-of-the-art computations. In particular, we compare our importance sampling method (at $500\,000$ samples with 99\% confidence intervals) and weighted-average upper bound to 
 * Chua et al.'s lower bound, and two approximation methods: an alternative importance sampling method and an order statistic method [^1] (at $500\,000$ samples with a 99\% confidence upper interval; the lower bound serving as their lower bound to ther confidence interval),
 * Shenfeld and Feldman's upper bound [^2],
 * Feldman and Shenfeld's lower and upper bounds [^3].
 
-We plot the values $\delta^{\mathcal{U}}_{\mathcal{M}\circ\Pi}(\varepsilon)$ with respect to $\varepsilon$ for fixed $k$ and $\sigma$. We claim that Chua et al.'s and our approximation method perform closely but, by comparing the confidence intervals, our is more accurate at this task for small $\delta$ values (i.e., $\delta<10^{-4}$) and avoids catastrophic failure more frequently. We also mention that the ower bounds are quite close to $\delta^\U_{\M\circ\Pi}$. Our weighted average (upper) bounds are usually looser than the state-of-the-art upper bounds, but are more robust and fail less for the smaller $\delta$ (as seen, for example, in the plots for $k=2$ or $k=1\,000$).  
+We plot the values $\delta^{\mathcal{U}}\sb{\mathcal{M}\circ\Pi}(\varepsilon)$ with respect to $\varepsilon$ for fixed $k$ and $\sigma$. We claim that Chua et al.'s and our approximation method perform closely but, by comparing the confidence intervals, our is more accurate at this task for small $\delta$ values (i.e., $\delta<10^{-4}$) and avoids catastrophic failure more frequently. We also mention that the ower bounds are quite close to $\delta^\U\sb{\M\circ\Pi}$. Our weighted average (upper) bounds are usually looser than the state-of-the-art upper bounds, but are more robust and fail less for the smaller $\delta$ (as seen, for example, in the plots for $k=2$ or $k=1\,000$).  
 
 In addition, we provide plots of the necessary $\sigma$ to obtain desired $\varepsilon$ and $\delta$ for varying $k$. This requires inverting the state-of-the-art and our computations, which we do with the same inverse search function (we note that the original authors do not provide an explicit inversion in this sense). Our claims and results follow analogously: Examining the shaded areas (the inversion of the previous confidence intervals) shows that the inverse search for our approximation method is more robust than state-of-the-art approaches. In particular, it has a more concentrated shaded area— barely visible in some cases— and a more stable curve. However, it can overestimate the necessary $\sigma$ for larger $k$ and $\delta$ values due to the inaccuracy inherited from the approximation. Our weighted-average curve remains constant due to the expression of the weighted-average bound for equal mechanisms, showing a more significant overestimation than the alternative upper bounds. However, it remains robust when these bounds fail to compute (as seen in the plots).  
 
 In our work, we also mention that Chua et al.'s approximation have a faster clock-wall runtime than ours. To remove any bias runtime could have, we also test the scenario where we increase the number of iterations of Chua et al.'s approaches so that their runtime is above ours. We claim that the analogous results hold as confirmed by the "equal-runtime" plots.
 
-#### Main Result 2: Evaluation on the Privacy--Utility--Trust Tradeoff
+#### Main Result 2: Evaluation on the Privacy–Utility–Trust Tradeoff
 
 Our paper claims that when varying the file size linearly, the runtime also
 increases linearly. This claim is reproducible by executing our
@@ -353,7 +341,7 @@ List each experiment to execute to reproduce your results. Describe:
  - How much space it consumes on disk (approximately) (omit if <10GB).
  - Which claim and results does it support, and how.
 
-#### Experiment 1: Name
+#### Experiment 1: Plots of the Privacy Profiles and Comparison with the State of the Art
 - Time: replace with estimate in human-minutes/hours + compute-minutes/hours.
 - Storage: replace with estimate for disk space used (omit if <10GB).
 
@@ -379,6 +367,8 @@ Results are divided into three folders:
 * `Plots/Comparison` includes the CSV file and all plots of the comparison of our aproximation method to compute the privacy profile with the state of the art approaches.
 * `Plots/Inverse` includes the CSV file and all plots of the necessary $\sigma$ to obtain $(\varepsilon,\delta)$-DP with respect to $k$ of state-of-the-art and our approaches.
 
+In addition, the `Comparison` and `Inverse` folders include the `time_comparison.txt`, which list the runtimes of each method for each parameters, and `warningSF.txt` that includes the warning messages of Shenfeld and Feldman's upper bound (see Appendix B).
+
 The plots show the advantages and limitations of using our approaches and how they compare with the state of the art, following our results in [Main Result 1](#Main-Result-1-Plots-of-the-Privacy-Profiles-and-Comparison-with-the-State-of-the-Art).
 
 In addition, the number of samples used number for the importance sampling and order statistics methods (default: `500_000`) can be changed with the command:
@@ -391,9 +381,9 @@ Furthermore, the variant that increases the compute time of Chua et al.'s approx
 python main.py --folder-name PlotsEqualTime --increase-time-chua True
 ```
 
-Plots and CSV files will then be placed in the folder `PlotsEqualTime`, whose name can be changed in the previous command. 
+Plots and CSV files will then be placed in the folder `PlotsEqualTime`, whose name can be changed in the previous command.
 
-#### Experiment 2: Example Name
+#### Experiment 2: Evaluation on the Privacy–Utility–Trust Tradeoff
 
 - Time: 10 human-minutes + 3 compute-hours
 - Storage: 20GB
@@ -413,6 +403,11 @@ standard deviations in the `output-folder/` directory. You will also find there
 the plots for "Figure 1a" in `.pdf` format and the table for "Table 3" in `.tex`
 format. These can be directly compared to the results reported in the paper, and
 should not quantitatively vary by more than 5% from expected results.
+
+
+-----
+
+Add here
 
 
 ## Limitations (Required for Functional and Reproduced badges)
@@ -443,3 +438,13 @@ Experiments **E1** and **E2** can be run with different $\varepsilon$, $\delta$,
 Performing the experiment for mechanisms other than the Laplace and Gaussian requires adapting the code, and in particular, requires searching expressions on their privacy profiles, which can change significantly between mechanisms. 
 
 ## References
+
+[^1]: L. Chua et al., “Balls-and-Bins sampling for DP-SGD,” in Proceedings of The 28th International Conference on Artificial Intelligence and Statistics, PMLR, Apr. 2025, pp. 946–954. Accessed: Apr. 14, 2026. [Online]. Available: https://proceedings.mlr.press/v258/chua25a.html
+[^2]: M. Shenfeld and V. Feldman, “Privacy amplification by random allocation,” in Advances in Neural Information Processing Systems, Curran Associates, Inc., 2025, pp. 96188–96230. doi: 10.52202/085713-3215.
+[^3]: V. Feldman and M. Shenfeld, “Efficient privacy loss accounting for subsampling and random allocation,” Jul. 06, 2026, arXiv: arXiv:2602.17284. doi: 10.48550/arXiv.2602.17284.
+[^4]: S. P. Liew, S. Hasegawa, and T. Takahashi, “Privacy amplification via shuffled check-ins,” Jul. 04, 2023, arXiv: arXiv:2206.03151. doi: 10.48550/arXiv.2206.03151.
+[^5]: B. Becker and R. Kohavi, “Adult”. UCI Machine Learning Repository, 1996. doi: 10.24432/C5XW20.
+[^6]: R. Brand, J. Domingo-Ferrer, and J. M. Mateo-Sanz, 
+“Reference data sets to test and compare SDC methods for protection of numerical microdata”, 
+Tech. Rep. European project IST-2000-25069 CASC, Apr. 2002. [Online]. 
+Available: https://research.cbs.nl/casc/CASCrefmicrodata.pdf
