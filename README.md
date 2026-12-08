@@ -1,9 +1,7 @@
 # Probabilistic Parallel Composition
-This repository includes the complete code for the experiments and plots for the submission to VLDB 2027 titled:
+This repository includes the complete code for the experiments and plots for the submission to PETS 2027.2 titled:
 
 *The Privacy–Utility–Trust Tradeoff in Differential Privacy under Distributed Curators with Probabilistic Parallel Composition*
-
-by Àlex Miranda-Pascual, Felix Morsbach, Javier Parra-Arnau, and Thorsten Strufe.
 
 ## Overview
 
