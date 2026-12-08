@@ -201,10 +201,54 @@ def delta_Gaussian_weighted_average(sd, target_eps, weights_partition, weights_n
                                         - np.exp(target_eps)*scipy.special.erfc((1/(2*sd*weight_noise)+target_eps*sd*weight_noise)/np.sqrt(2)))
     return delta
 
-def sd_Gaussian_weighted_average(delta, target_eps, weights_partition, weights_noise):
-    minimize_output = scipy.optimize.root(lambda x: delta_Gaussian_weighted_average(x,target_eps,weights_partition,weights_noise)-delta, x0=1, tol=1E-12)
+def sd_Gaussian_weighted_average_old(delta, target_eps, weights_partition, weights_noise):
+    minimize_output = scipy.optimize.root(lambda x: delta_Gaussian_weighted_average(x,target_eps,weights_partition,weights_noise)-delta, x0=len(weights_partition),
+                                          tol=1E-11, method='lm')
+
+    if not minimize_output['success']:
+        raise ValueError(f"Optimization failed to converge for delta={delta}, k={len(weights_partition)}, {weights_noise}", minimize_output)
 
     return minimize_output['x'][0]
+
+
+def sd_Gaussian_weighted_average(delta, target_eps, weights_partition, weights_noise):
+    #objective = lambda x: np.log(delta_Gaussian_weighted_average(x, target_eps, weights_partition, weights_noise)) - np.log(delta)
+    objective = lambda x: delta_Gaussian_weighted_average(x, target_eps, weights_partition, weights_noise) - delta
+    """
+    We use brentq for the optimal value. We need to find the lower and upper parameter.
+    We do so with the following lines of code knowing that objective is decreasing with respect to its input sd.
+    """
+    x0 = 1  # Initial guess
+    f0 = objective(x0)
+
+    if f0 >= 0:
+        # Delta is too large: increase sd
+        lower = x0
+        upper = x0 * 10
+
+        for _ in range(100):
+            if objective(upper) <= 0:
+                break
+            upper *= 10
+            lower *= 10
+        else:
+            raise RuntimeError("Could not find an upper bracket")
+
+    else:
+        # Delta is too small: decrease sd
+        upper = x0
+        lower = x0 / 10
+
+        for _ in range(100):
+            if objective(lower) >= 0:
+                break
+            lower /= 10
+            upper /= 10
+        else:
+            raise RuntimeError("Could not find a lower bracket")
+
+    sd = scipy.optimize.brentq(objective, a=lower, b=upper)
+    return sd
 
 def sd_Gaussian_parallel_bounded(delta, weights_noise, target_eps):
     delta0 = 1/2 - np.exp(target_eps)*norm.cdf(-np.sqrt(2*target_eps))

@@ -45,10 +45,17 @@ The repository is divided into two experiments (each contained into their specif
 - **E1** *Privacy Profiles*: This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
    - Executing `GenerateComparison.py` will generate the plots for Figure 2 and 3 (and Figures 5 to 13 in the appendix).
 - **E2** *Utility Experiments*: This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
-   - The calculation of the (protected) queries are done with the `calc_results.ipynb` notebook.
-   - The numerical approximation of the privacy parameters for the specific Gaussian composition theorem can take a significant amount of time depending on the configuration (on the order of hours). Thus, the `calc_results.ipynb` notebook to calculate the (protected) queries expects these parameters to be precomputed. This precomputation is done with the `pre_calc_optimal_sd_dist.py` and `pre_calc_optimal_sd_equal.py` scripts, which produce *csv* files, which are read by the calculation notebook. For convenience, we add two precomputed results in `optimal_sds_dist.csv` and `optimal_sds_equal.csv`, but additional values can be computed at will.
-   - The `calc_results.ipynb` notebook produces three results file in `/results/`: `texas_diff.csv`, `texas_equal.csv`, and `texas_equal_sds.csv`. Again, for convenience, we add the result files we used for the creation of the plots in the paper.
-   - The `plots.ipynb` notebook reads in these result files and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`.
+   - The code is split into multiple stages, where each later stage takes as input the output of the previous stage.
+   - The first stage precomputes the privacy parameters required for the later stages and actual experiments. 
+      - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian prob-parallel cases. 
+      - The `post_process_sds_search.ipynb` notebook further processes these artifacts and outputs the privacy parameters for our experiments as `optimal_sds_*.csv` files. 
+      - Please note that calculating the artifacts across all K, datasets, and privacy levels can take a significant amount of time. Therefore, we provide the precomputed values we used in our experiment as the `optimal_sds_*.csv` files. Further, by default we limit each script to a small subset of Ks and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources.
+      - The `precompute_shuffle_dp.py` script precomputes the noise parameters for the shuffling comparison and outputs them as `optimal_sds_shuffling.csv`.
+      - In total, this first stage produces all required `optimal_sds_*.csv` files required for the next stage.
+   - The calculation of the (protected) queries are done with the `calc_results_<dataset>.ipynb` notebooks. 
+      - There is one notebook for each dataset and each notebook calculates our main experiment results, the comparison to shuffling, large Ks, and the comparison to SOTA. Each notebook produces multiple result files in `results/`. 
+      - Given we repeat each query 100 times, we also provide the results we used in our production run and as input for the plots in the paper as `results/*.csv`. Please note that recalculating the results for 100 iterations also will take time, especially for the Texas dataset it can easily require multiple hours. 
+   - The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. We also provide each figure from our paper/experiment in `/fig` for your convenience.
 
 Perhaps we should more these bullet points below.
 
