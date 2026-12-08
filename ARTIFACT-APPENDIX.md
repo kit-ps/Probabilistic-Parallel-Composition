@@ -45,19 +45,6 @@ The repository is divided into two experiments (each contained into their specif
 - **E1** *Plots of the Privacy Profiles and Comparison with the State of the Art*: This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
    - Executing `main.py` will generate the plots for Figure 2 and 3 (and Figures 5 to 13 in the appendix).
 - **E2** *Evaluation on the Privacy–Utility–Trust Tradeoff*: This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
-   - The code is split into multiple stages, where each later stage takes as input the output of the previous stage.
-   - The first stage precomputes the privacy parameters required for the later stages and actual experiments. 
-      - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian prob-parallel cases. 
-      - The `post_process_sds_search.ipynb` notebook further processes these artifacts and outputs the privacy parameters for our experiments as `optimal_sds_*.csv` files. 
-      - Please note that calculating the artifacts across all K, datasets, and privacy levels can take a significant amount of time. Therefore, we provide the precomputed values we used in our experiment as the `optimal_sds_*.csv` files. Further, by default we limit each script to a small subset of Ks and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources.
-      - The `precompute_shuffle_dp.py` script precomputes the noise parameters for the shuffling comparison and outputs them as `optimal_sds_shuffling.csv`.
-      - In total, this first stage produces all required `optimal_sds_*.csv` files required for the next stage.
-   - The calculation of the (protected) queries are done with the `calc_results_<dataset>.ipynb` notebooks. 
-      - There is one notebook for each dataset and each notebook calculates our main experiment results, the comparison to shuffling, large Ks, and the comparison to SOTA. Each notebook produces multiple result files in `results/`. 
-      - Given we repeat each query 100 times, we also provide the results we used in our production run and as input for the plots in the paper as `results/*.csv`. Please note that recalculating the results for 100 iterations also will take time, especially for the Texas dataset it can easily require multiple hours. 
-   - The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. We also provide each figure from our paper/experiment in `/fig` for your convenience.
-
-Perhaps we should move these bullet points below.
 
 ### Security/Privacy Issues and Ethical Concerns (Required for all badges)
 
@@ -105,7 +92,10 @@ Replace this with the following:
 
 I've just copied what i had for USENIX. I guess a few things change
 
-We ran our experiments on a server equipped with an AMD EPYC 7702P 64-Core Processor. We note that approximately 1.7\,GB of RAM is sufficient to run our code. Experiment **E1** is parallelized with 30 cores.
+Our experiments do not require any special hardware and can be executed on any modern machine. 
+For reference, we ran our experiments on a server equipped with an AMD EPYC 7702P 64-Core Processor.
+Experiment **E1** is parallelized with 30 cores.
+Experiment **E2** is single-threaded.
 
 ### Software Requirements (Required for Functional and Reproduced badges)
 
@@ -145,20 +135,32 @@ as follows.
 
 We run our code on Ubuntu 24.04. 
 
-For Experiment **E1**, the code is written entirely in Python 3.14.10. The basic packages required to run the code are `matplotlib`, `numpy`, `pandas`, and `scipy`. In addition, the following packages are also required to run the state-of-the-art mechanisms we compare to.
+Unfortunately, our experiments require two distinct python environments due to dependencies of the code from related work we integrate. Therefore, we describe in the following how to setup two parallel conda environments, one for **E1-privacy profiles** and one for **E2-utility experiments**.
+
+For our experiments, we work with Conda and its environments. We recommend following their user guide to install Conda: \href{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}. 
+
+For Experiment **E1**, the code is based on Python 3.14.10. The basic packages required to run the code are `matplotlib`, `numpy`, `pandas`, and `scipy`. In addition, the following packages are also required to run the state-of-the-art mechanisms we compare to.
 * `absl-py` and `dp_accounting` are necessary to run Chua et al.'s functions [^1] (see [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting)). Their full repository is downloaded in the `dpsgd_batch_samples_accounting` folder. 
 * Shenfeld and Feldman's functions [^2] are included as the package `random_allocation` (see [Random Allocation for Differential Privacy](https://github.com/moshenfeld/random_allocation/)).
 * Feldman and Shenfeld's functions [^3] are included as the package `PLD_accounting` (see [PLD_accounting](https://github.com/moshenfeld/PLD_accounting)).
 
 
-For Experiment **E2**, ... So I would combine it, but I know that the state-of-the-art packages failed for a version of python older than 3.14.10, so I am guessing that you use another and we need to distinguish it.
+For Experiment **E2**, to compute the state-of-the-art shuffling mechanisms for Gaussian mechanisms, we use the implementation by Liew et al. [^4] (see [ShuffGauss](https://github.com/spliew/shuffgauss)).
+This `suffgauss` package requires python 3.10. We thus create the python environment as:
 
-To compute the state-of-the-art shuffling mechanisms for Gaussian mechanisms, we use the implementation by Liew et al. [^4] (see [ShuffGauss](https://github.com/spliew/shuffgauss)).
+```bash
+cd utility-experiments
+conda create -n ppc-exp2 python=3.10
+conda activate ppc-exp2
+pip install -r requirements.txt
 
-For our experiments, we work with Conda and its environments. We recommend following their user guide to install Conda: \href{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}. We used the version \texttt{conda 24.7.1}.
+git clone https://github.com/spliew/shuffgauss
+cd shuffgauss
+pip install -e .
+```
 
 We use three databases in Experiment **E2** (Experiment **E1** does not use databases). These are:
-- The Adult database was derived from the US Census Bureau’s 1994–1995 Current Population Survey (CPS) can be downloaded from Becker and Kohavi [^5].
+- The Adult database was derived from the US Census Bureau’s 1994–1995 Current Population Survey (CPS) can be downloaded from Becker and Kohavi [^5]. We include this database in the repository.
 - The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census (http://www.census.gov/DES/www/welcome.html) for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al. [^6]. 
 - The Texas100X database is originally released by the Texas Department of State Health Services (DSHS). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can also be [downloaded already preprocessed](https://drive.google.com/drive/folders/1nDDr8OWRaliIrUZcZ-0I8sEB2WqAXdKZ).
 
@@ -384,31 +386,35 @@ python main.py --folder-name PlotsEqualTime --increase-time-chua True
 Plots and CSV files will then be placed in the folder `PlotsEqualTime`, whose name can be changed in the previous command.
 
 #### Experiment 2: Evaluation on the Privacy–Utility–Trust Tradeoff
+The code is split into multiple stages, where each later stage takes as input the output of the previous stage.
+- The first stage precomputes the privacy parameters required for the later stages and actual experiments. 
+    - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian prob-parallel cases. 
+    - The `post_process_sds_search.ipynb` notebook further processes these artifacts and outputs the privacy parameters for our experiments as `optimal_sds_*.csv` files. 
+    - Please note that calculating the artifacts across all K, datasets, and privacy levels can take a significant amount of time. Therefore, we provide the precomputed values we used in our experiment as the `optimal_sds_*.csv` files. Further, by default we limit each script to a small subset of Ks and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources.
+    - The `precompute_shuffle_dp.py` script precomputes the noise parameters for the shuffling comparison and outputs them as `optimal_sds_shuffling.csv`.
+    - In total, this first stage produces all required `optimal_sds_*.csv` files required for the next stage.
+- The calculation of the (protected) queries are done with the `calc_results_<dataset>.ipynb` notebooks. 
+    - There is one notebook for each dataset and each notebook calculates our main experiment results, the comparison to shuffling, large Ks, and the comparison to SOTA. Each notebook produces multiple result files in `results/`.
+    - By default, we configured each `calc_results_*.ipynb` notebook to only compute 5 repetitions to verify the code. However, this will make the results naturally noisy. For the precomputed results in the repository, we ran 100 repetitions. Reproducing these results will take multiple hours, as especially the large K experiments with the large datasets take a significant amount of time to compute. 
+    - Thus, we also provide the results we used in our production run and as input for the plots in the paper as `results/*.csv`. 
+- The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. We also provide each figure from our paper/experiment in `/fig` for your convenience.
 
-- Time: 10 human-minutes + 3 compute-hours
-- Storage: 20GB
+##### Execution
 
-This example experiment reproduces
-[Main Result 2: Example Name](#main-result-2-example-name), the following script
-will run the simulation automatically with the different parameters specified in
-the paper. (You may run the following command from the example Docker image.)
-
+For calculating the noise parameters for the tight Gaussian prop-parallel version:
 ```bash
-python3 main.py
+python find_optimal_sd_<version>.py
+```
+By default we limit each script to a small subset of Ks and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources. However, these scripts are still expected to take multiple hours to complete, even for small subsets of K. 
+
+For calculating the shuffle noise parameters:
+```bash
+python precompute_shuffle_dp.py --dataset-sizes 48842 --input-csv optimal_sds_equal_adult.csv --output-csv optimal_sds_shuffling.csv
+python precompute_shuffle_dp.py --dataset-sizes 925128 --input-csv optimal_sds_equal_texas.csv --output-csv optimal_sds_shuffling.csv
+python precompute_shuffle_dp.py --dataset-sizes 1080 --input-csv optimal_sds_equal_census.csv --output-csv optimal_sds_shuffling.csv
 ```
 
-Results from this example experiment will be aggregated over several iterations
-by the script and output directly in raw format along with variances and
-standard deviations in the `output-folder/` directory. You will also find there
-the plots for "Figure 1a" in `.pdf` format and the table for "Table 3" in `.tex`
-format. These can be directly compared to the results reported in the paper, and
-should not quantitatively vary by more than 5% from expected results.
-
-
------
-
-Add here
-
+For all other notebooks, start a jupyter server with `jupyter notebook` and visit the link displayed. Afterwards they can be executed as common notebooks (or run via papermill in the terminal).
 
 ## Limitations (Required for Functional and Reproduced badges)
 
@@ -433,7 +439,8 @@ modules and functionality or running more iterations of a specific module.
 
 -----
 
-Experiments **E1** and **E2** can be run with different $\varepsilon$, $\delta$, $k$, and $\sigma_i$ distribution by modifying the source code. In addition, Experiment **E2** can also be run with different databases and query functions, as long as these have a logical division into $k$ parts. 
+Experiments **E1** and **E2** can be run with different $\varepsilon$, $\delta$, $k$, and $\sigma_i$ distribution by modifying the source code. In addition, Experiment **E2** can also be run with different databases and query functions, as long as these have a logical division into $k$ parts.
+However, please note that adapting **E2** to different parameters will require a substantial amount of precomputing.
 
 Performing the experiment for mechanisms other than the Laplace and Gaussian requires adapting the code, and in particular, requires searching expressions on their privacy profiles, which can change significantly between mechanisms. 
 
