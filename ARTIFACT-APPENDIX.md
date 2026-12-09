@@ -135,9 +135,9 @@ as follows.
 
 We run our code on Ubuntu 24.04. 
 
-Unfortunately, our experiments require two distinct python environments due to dependencies of the code from related work we integrate. Therefore, we describe in the following how to setup two parallel conda environments, one for **E1-privacy profiles** and one for **E2-utility experiments**.
+Unfortunately, our experiments require two distinct python environments due to dependencies of the code from related work we integrate. Therefore, we describe in the following how to setup two parallel conda environments, one for **E1-privacy profiles**and one for **E2-utility experiments**.
 
-For our experiments, we work with Conda and its environments. We recommend following their user guide to install Conda: \href{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}. 
+For our experiments, we work with Conda and its environments. We recommend following their user guide to install Conda (https://docs.conda.io/projects/conda/en/stable/user-guide/index.html}{https://docs.conda.io/projects/conda/en/stable/user-guide/index.html).
 
 For Experiment **E1**, the code is based on Python 3.14.10. The basic packages required to run the code are `matplotlib`, `numpy`, `pandas`, and `scipy`. In addition, the following packages are also required to run the state-of-the-art mechanisms we compare to.
 * `absl-py` and `dp_accounting` are necessary to run Chua et al.'s functions [^1] (see [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting)). Their full repository is downloaded in the `dpsgd_batch_samples_accounting` folder. 
@@ -146,7 +146,7 @@ For Experiment **E1**, the code is based on Python 3.14.10. The basic packages r
 
 
 For Experiment **E2**, to compute the state-of-the-art shuffling mechanisms for Gaussian mechanisms, we use the implementation by Liew et al. [^4] (see [ShuffGauss](https://github.com/spliew/shuffgauss)).
-This `suffgauss` package requires python 3.10. We thus create the python environment as:
+The corresponding `shuffgauss` package requires Python 3.10. We thus create the python environment as:
 
 ```bash
 cd utility-experiments
@@ -184,8 +184,7 @@ Running Experiment **E1** takes XXXX compute hours with the default parameters a
 
 Running Experiment **E2** takes XXXX computes hours... (and human hours).
 
-The artifact size is around XXXXX GB, as it contains the databases tested and the output from one run of each the experiment.
-Running the experiments again with the default databases and parameters will not require additional disk space.
+The artifact size is around XXXXX GB, as it contains the output from one run of each the experiment. Running the experiments again with the default databases and parameters will not require additional disk space.
 
 ## Environment (Required for all badges)
 
@@ -386,26 +385,28 @@ python main.py --folder-name PlotsEqualTime --increase-time-chua True
 Plots and CSV files will then be placed in the folder `PlotsEqualTime`, whose name can be changed in the previous command.
 
 #### Experiment 2: Evaluation on the Privacy–Utility–Trust Tradeoff
+- Time: ?????
+
 The code is split into multiple stages, where each later stage takes as input the output of the previous stage.
 - The first stage precomputes the privacy parameters required for the later stages and actual experiments. 
-    - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian prob-parallel cases. 
+    - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian cases (PPC-Tight). 
     - The `post_process_sds_search.ipynb` notebook further processes these artifacts and outputs the privacy parameters for our experiments as `optimal_sds_*.csv` files. 
-    - Please note that calculating the artifacts across all K, datasets, and privacy levels can take a significant amount of time. Therefore, we provide the precomputed values we used in our experiment as the `optimal_sds_*.csv` files. Further, by default we limit each script to a small subset of Ks and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources.
+    - Please note that calculating the artifacts across all $k$, databases, and privacy levels can take a significant amount of time. Therefore, we provide the precomputed values we used in our experiment as the `optimal_sds_*.csv` files. Further, by default we limit each script to a small subset of $k$ values and one privacy level (see, e.g., line 16–17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources.
     - The `precompute_shuffle_dp.py` script precomputes the noise parameters for the shuffling comparison and outputs them as `optimal_sds_shuffling.csv`.
     - In total, this first stage produces all required `optimal_sds_*.csv` files required for the next stage.
 - The calculation of the (protected) queries are done with the `calc_results_<dataset>.ipynb` notebooks. 
-    - There is one notebook for each dataset and each notebook calculates our main experiment results, the comparison to shuffling, large Ks, and the comparison to SOTA. Each notebook produces multiple result files in `results/`.
+    - There is one notebook for each dataset and each notebook calculates our main experiment results, the comparison to shuffling, large $k$ values (i.e., $k\geq1000$), and the comparison to the state of the art (Figure . Each notebook produces multiple result files in `results/`.
     - By default, we configured each `calc_results_*.ipynb` notebook to only compute 5 repetitions to verify the code. However, this will make the results naturally noisy. For the precomputed results in the repository, we ran 100 repetitions. Reproducing these results will take multiple hours, as especially the large K experiments with the large datasets take a significant amount of time to compute. 
     - Thus, we also provide the results we used in our production run and as input for the plots in the paper as `results/*.csv`. 
 - The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. We also provide each figure from our paper/experiment in `/fig` for your convenience.
 
 ##### Execution
 
-For calculating the noise parameters for the tight Gaussian prop-parallel version:
+For calculating the noise parameters for the PPC-Tight curves, run the following command with the corresponding `<version>`:
 ```bash
 python find_optimal_sd_<version>.py
 ```
-By default we limit each script to a small subset of Ks and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources. However, these scripts are still expected to take multiple hours to complete, even for small subsets of K. 
+By default, we limit each script to a small subset of $k$ values and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources. However, these scripts are still expected to take multiple hours to complete, even for small subsets of $k$. 
 
 For calculating the shuffle noise parameters:
 ```bash
@@ -451,7 +452,4 @@ Performing the experiment for mechanisms other than the Laplace and Gaussian req
 [^3]: V. Feldman and M. Shenfeld, “Efficient privacy loss accounting for subsampling and random allocation,” Jul. 06, 2026, arXiv: arXiv:2602.17284. doi: 10.48550/arXiv.2602.17284.
 [^4]: S. P. Liew, S. Hasegawa, and T. Takahashi, “Privacy amplification via shuffled check-ins,” Jul. 04, 2023, arXiv: arXiv:2206.03151. doi: 10.48550/arXiv.2206.03151.
 [^5]: B. Becker and R. Kohavi, “Adult”. UCI Machine Learning Repository, 1996. doi: 10.24432/C5XW20.
-[^6]: R. Brand, J. Domingo-Ferrer, and J. M. Mateo-Sanz, 
-“Reference data sets to test and compare SDC methods for protection of numerical microdata”, 
-Tech. Rep. European project IST-2000-25069 CASC, Apr. 2002. [Online]. 
-Available: https://research.cbs.nl/casc/CASCrefmicrodata.pdf
+[^6]: R. Brand, J. Domingo-Ferrer, and J. M. Mateo-Sanz,  “Reference data sets to test and compare SDC methods for protection of numerical microdata”, Tech. Rep. European project IST-2000-25069 CASC, Apr. 2002. [Online]. Available: https://research.cbs.nl/casc/CASCrefmicrodata.pdf
