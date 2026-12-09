@@ -1,4 +1,4 @@
-# Artifact Appendix (Required for all badges)
+# Artifact Appendix
 
 Paper title: **The Privacy–Utility–Trust Tradeoff in Differential Privacy under Distributed Curators with Probabilistic Parallel Composition**
 
@@ -7,34 +7,6 @@ Requested Badge(s):
   - [X] **Functional**
   - [X] **Reproduced**
 
-Authors can provide this content _either_ as a separate file in their artifact
-_or_ as part of their existing documentation (e.g., `README.md`). In the latter
-case, you should have the same section titles as in this template.
-
-This template includes several placeholders. When filling in this template for
-their artifact, the authors should:
-
-1. Remove this note.
-2. Delete the sections that are _not_ required for the badge(s) they are
-   applying for.
-3. Omit suffixes of the form "(required/encouraged for badge ...)" from the
-   section titles.
-4. Authors should not leave the placeholder descriptions initially provided with
-   this file into the submitted version with their artifact.
-
-While this template is provided for artifact review, you should write your
-instructions for someone trying to reuse your artifact in the future (i.e., not
-an artifact reviewer).
-
-## Description (Required for all badges)
-Replace this with the following:
-
-1. List the paper that the artifact relates to (i.e., paper title, authors,
-   year, or even a BibTex cite).
-2. A short description of your artifact and how it is relevant to your paper.
-
-------
-
 This repository includes the complete code for the experiments and plot generation for the paper:
 
 Àlex Miranda-Pascual, Felix Morsbach, Javier Parra-Arnau, and Thorsten Strufe. *The Privacy–Utility–Trust Tradeoff in Differential Privacy under Distributed Curators with Probabilistic Parallel Composition*. In: Proceedings of Privacy Enhancing Technologies (PoPETs 2027.2).
@@ -42,96 +14,24 @@ This repository includes the complete code for the experiments and plot generati
 This artifact is available at [our GitHub repository](https://github.com/kit-ps/Probabilistic-Parallel-Composition).
 
 The repository is divided into two experiments (each contained into their specific folder): 
-- **E1** *Plots of the Privacy Profiles and Comparison with the State of the Art*: This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
+- **E1** *Plots of the Privacy Profiles and Comparison with the State of the Art* (`privacy-profile` folder): This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
    - Executing `main.py` will generate the plots for Figure 2 and 3 (and Figures 5 to 13 in the appendix).
-- **E2** *Evaluation on the Privacy–Utility–Trust Tradeoff*: This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
+- **E2** *Evaluation on the Privacy–Utility–Trust Tradeoff* (`utility-results` folder): This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
 
-### Security/Privacy Issues and Ethical Concerns (Required for all badges)
-
-Replace this with a description of security or privacy risks that your artifact
-may hold for the machine of the person trying to evaluate or reuse your
-artifact. This is especially relevant for artifacts that _disable a security
-mechanism_, such as a firewall, ASLR, etc., to demonstrate an attack, as well as
-to artifacts that _run vulnerable code_, such as exploits, malware samples,
-etc., to demonstrate a vulnerability.
-
-User study artifacts that include anonymized transcripts or survey responses
-should list the ethical review / IRB process followed to obtain participants'
-consent to publishing this anonymized dataset. They may also list how
-participants were compensated.
-
-
------
+### Security/Privacy Issues and Ethical Concerns
 
 Our code consists of Python scripts that require only standard packages and state-of-the-art packages. We are not aware of any malicious content or risks associated with downloading and using our artifact. Our artifact is unable to collect any information from its users. 
 
-## Basic Requirements (Required for Functional and Reproduced badges)
+## Basic Requirements
 
-For both sections below, if you are giving reviewers remote access to special
-hardware (e.g., Intel SGX v2.0) or proprietary software (e.g., Matlab R2025a)
-for the purpose of the artifact evaluation, do not provide these instructions
-here but rather in the corresponding submission field on HotCRP.
-
-### Hardware Requirements (Required for Functional and Reproduced badges)
-
-Replace this with the following:
-
-1. A list of the _minimal hardware requirements_ to execute your artifact. If no
-   specific hardware is needed, then state "Can run on a laptop (No special
-   hardware requirements)". You may state how a researcher could gain access to
-   that hardware, e.g., by buying, renting, or even emulating it.
-2. When applying for the "Reproduced" badge, list _the specifications of the
-   hardware_ on which the experiments reported in the paper were performed. This
-   is especially relevant in cases were results might be influenced by the
-   hardware used (e.g., latency, bandwidth, throughput experiments, etc.).
-3. If your experiments require significant hardware resources (e.g., more than 8
-   CPU cores, more than 16GB RAM) consider providing experiments with reduced
-   scale, especially for the "Functional" badge.
-
----------
-
-I've just copied what i had for USENIX. I guess a few things change
+### Hardware Requirements
 
 Our experiments do not require any special hardware and can be executed on any modern machine. 
 For reference, we ran our experiments on a server equipped with an AMD EPYC 7702P 64-Core Processor.
 Experiment **E1** is parallelized with 30 cores.
 Experiment **E2** is single-threaded.
 
-### Software Requirements (Required for Functional and Reproduced badges)
-
-Replace this with the software required to run your artifact and its versions,
-as follows.
-
-1. List the OS you used to run your artifact, along with its version (e.g.,
-   Ubuntu 22.04). If your artifact can only run on a specific OS or a specific
-   OS version, list it and explain why here. In general, your artifact reviewers
-   will probably have access to a machine with a different OS or different OS
-   version than yours; they should still be able to run appropriately packaged
-   artifacts.
-2. List the OS packages that your artifact requires, along with their versions.
-3. Artifact packaging: If you use a container runtime (e.g., Docker) to run the
-   artifact, list the container runtime and its version (e.g., Docker 23.0.3).
-   If you use VMs, list the hypervisor (e.g., VirtualBox) to run the artifact.
-4. List the programming language compiler or interpreter you used to run your
-   artifact (e.g., Python 3.13.7). Your Docker image or VM image should have
-   this version of the programming languages installed already. Your Dockerfile
-   should start from a base image with this programming language version.
-5. List packages that your artifact depends on, along with their versions. For
-   example, Python-based privacy-preserving machine learning artifacts typically
-   require `numpy`, `scipy`, etc. You may point to a file in your artifact with
-   this list, such as a `requirements.txt` file. If you rely on proprietary
-   software (e.g. Matlab R2025a), list this here and consider providing access
-   to reviewers through HotCRP.
-6. List any machine learning models required to run your artifact, along with
-   their versions. If your model is hosted on a different repository, such as on
-   Zenodo, then your artifact should download it automatically (same for
-   datasets). If a required ML model is _not_ in your artifact, provide a dummy
-   model to demonstrate the functionality of the rest of your artifact.
-7. List any datasets required to run your artifact. If any required dataset is
-   not in your artifact, you should provide a synthetic dataset that showcases
-   the expected data format.
-
------
+### Software Requirements
 
 We run our code on Ubuntu 24.04. 
 
@@ -164,136 +64,30 @@ We use three databases in Experiment **E2** (Experiment **E1** does not use data
 - The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census (http://www.census.gov/DES/www/welcome.html) for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al. [^6]. 
 - The Texas100X database is originally released by the Texas Department of State Health Services (DSHS). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can also be [downloaded already preprocessed](https://drive.google.com/drive/folders/1nDDr8OWRaliIrUZcZ-0I8sEB2WqAXdKZ).
 
-### Estimated Time and Storage Consumption (Required for Functional and Reproduced badges)
+### Estimated Time and Storage Consumption
 
-Replace the following with estimated values for:
+Running Experiment **E1** takes 13 compute hours with the default parameters and 30 cores in the parallelization. All plots and CSV files are obtained directly from running the main.py file.
 
-- The overall human and compute times required to run the artifact.
-- The overall disk space consumed by the artifact.
+Running all parts of Experiment **E2** from the start takes multiple days. We provide the precomputed values for each stage to ease reproducibility. 
 
-This helps reviewers schedule the evaluation in their time plan and others in
-general to see if everything is running as intended. This should also be
-specified at a finer granularity for each experiment (see below).
+The artifact size is around 15 MB, as it contains the output from one run of each the experiment. Running the experiments again with the default databases and parameters will not require additional disk space.
 
-If your experiments require long compute times (e.g., more than 2 days) consider
-providing experiments with reduced scale, especially for the "Functional" badge.
+## Environment
 
-------------
-
-Running Experiment **E1** takes XXXX compute hours with the default parameters and 30 cores in the parallelization. All plots and CSV files are obtained directly from running the main.py file.
-
-Running Experiment **E2** takes XXXX computes hours... (and human hours).
-
-The artifact size is around XXXXX GB, as it contains the output from one run of each the experiment. Running the experiments again with the default databases and parameters will not require additional disk space.
-
-## Environment (Required for all badges)
-
-In the following, describe how to access your artifact and all related and
-necessary data and software components. Afterward, describe how to set up
-everything and how to verify that everything is set up correctly.
-
-### Accessibility (Required for all badges)
-
-Replace the following by a description of how to access your artifact via
-persistent sources. Valid hosting options are institutional and third-party
-digital repositories (e.g., GitHub, Gitlab, BitBucket, Zenodo, Figshare, etc.).
-Please do not use personal web pages or cloud storage services like Google
-Drive, Dropbox, etc.
-
-Note that once your artifact evaluation is finalized and a badge decision has
-been made, artifact chairs will collect a stable and persistent reference to
-your artifact to list on the website. For version-controlled repositories (e.g.,
-Git repositories), this will be a specific commit-id or tag.
-
-You _should not_ link to a specific commit here at submission time, as changes
-will likely happen during the evaluation process to address the reviewers'
-feedback, resulting in the link being out-of-date. Instead, you may link to the
-latest commit in your branch (e.g. main) as follows:
-https://github.com/PoPETS-AEC/example-docker-python-pip/tree/main
-
--------------
+### Accessibility
 
 The repository can be accessed at [our GitHub repository](https://github.com/kit-ps/Probabilistic-Parallel-Composition). 
 
+### Set Up Environment and Testing the Environment
 
-### Set Up the Environment (Required for Functional and Reproduced badges)
+To set up the environment follow the instructions in [Software Requirements](#Software-Requirements).
+Conda and pip commands exit successfully. 
 
-Replace the following by a description of how one should set up the environment
-for your artifact, including downloading and installing dependencies and the
-installation of the artifact itself (i.e., from the very first download or clone
-command one should perform). Be as specific as possible here. If possible, use
-code segments to simplify the workflow, e.g.,
-
-```bash
-git clone https://github.com/PoPETS-AEC/example-docker-python-pip.git
-docker build -t example-docker-python-pip:main .
-```
-
-Describe the expected results where it makes sense to do so.
-
---------------
-
-We provide an `environment.yml` file in the main folder of the artifact to easily set up an environment with all the necessary dependencies. After downloading the artifact, one can set up and activate the environment with the following commands:
-
-```bash
-conda env create -f environment.yml
-conda activate XXXX
-```
-
-### Testing the Environment (Required for Functional and Reproduced badges)
-
-Replace the following by a description of the basic functionality tests to check
-if the environment is set up correctly. These tests could be unit tests,
-training an ML model on very low training data, etc. If these tests succeed, all
-required software should be functioning correctly. Use code segments to simplify
-the workflow, e.g.,
-
-Launch the Docker container, attach the current working directory (i.e., run
-from the root of the cloned git repository) as a volume, set the context to be
-that volume, and provide an interactive bash terminal:
-
-```bash
-docker run --rm -it -v ${PWD}:/workspaces/example-docker-python-pip \
-    -w /workspaces/example-docker-python-pip \
-    --entrypoint bash example-docker-python-pip:main
-```
-
-Then within the Docker container, run:
-
-```bash
-./test.sh
-```
-
-Include the expected output.
-
-------
-
-Not sure what to write here? 
-
-## Artifact Evaluation (Required for Functional and Reproduced badges)
-
-This section should include all the steps required to evaluate your artifact's
-functionality and validate your paper's key results and claims. Therefore,
-highlight your paper's main results and claims in the first subsection. And
-describe the experiments that support your claims in the subsection after that.
+## Artifact Evaluation
 
 ### Main Results and Claims
 
-List all your paper's results and claims that are supported by your submitted
-artifacts.
-
 #### Main Result 1: Plots of the Privacy Profiles and Comparison with the State of the Art
-
-Describe the results in 1 to 3 sentences. Mention what the independent and
-dependent variables are; independent variables are the ones on the x-axes of
-your figures, whereas the dependent ones are on the y-axes. By varying the
-independent variable (e.g., file size) in a given manner (e.g., linearly), we
-expect to see trends in the dependent variable (e.g., runtime, communication
-overhead) vary in another manner (e.g., exponentially). Refer to the related
-sections, figures, and/or tables in your paper and reference the experiments
-that support this result/claim. See example below.
-
-----------------
 
 These results correspond to those of Experiment **E1**.
 
@@ -304,23 +98,14 @@ In addition, we compare the case of equal Gaussian mechanisms with the state-of-
 * Shenfeld and Feldman's upper bound [^2],
 * Feldman and Shenfeld's lower and upper bounds [^3].
 
-We plot the values $\delta^{\mathcal{U}}_{\mathcal{M}\circ\Pi}(\varepsilon)$ with respect to $\varepsilon$ for fixed $k$ and $\sigma$. We claim that Chua et al.'s and our approximation method perform closely but, by comparing the confidence intervals, our is more accurate at this task for small $\delta$ values (i.e., $\delta<10^{-4}$) and avoids catastrophic failure more frequently. We also mention that the ower bounds are quite close to $\delta^{\mathcal{U}}_{\mathcal{M}\circ\Pi}$. Our weighted average (upper) bounds are usually looser than the state-of-the-art upper bounds, but are more robust and fail less for the smaller $\delta$ (as seen, for example, in the plots for $k=2$ or $k=1\,000$).  
+We plot the values $\delta^{\mathcal{U}}_{\mathcal{M}\circ\Pi}(\varepsilon)$ with respect to $\varepsilon$ for fixed $k$ and $\sigma$. We claim that Chua et al.'s and our approximation method perform closely but, by comparing the confidence intervals, our is more accurate at this task for small $\delta$ values (i.e., $\delta<10^{-4}$) and avoids catastrophic failure more frequently. 
+We also mention that the ower bounds are quite close to $\delta^{\mathcal{U}}_{\mathcal{M}\circ\Pi}$. Our weighted average (upper) bounds are usually looser than the state-of-the-art upper bounds, but are more robust and fail less for the smaller $\delta$ (as seen, for example, in the plots for $k=2$ or $k=1\,000$).  
 
 In addition, we provide plots of the necessary $\sigma$ to obtain desired $\varepsilon$ and $\delta$ for varying $k$. This requires inverting the state-of-the-art and our computations, which we do with the same inverse search function (we note that the original authors do not provide an explicit inversion in this sense). Our claims and results follow analogously: Examining the shaded areas (the inversion of the previous confidence intervals) shows that the inverse search for our approximation method is more robust than state-of-the-art approaches. In particular, it has a more concentrated shaded area— barely visible in some cases— and a more stable curve. However, it can overestimate the necessary $\sigma$ for larger $k$ and $\delta$ values due to the inaccuracy inherited from the approximation. Our weighted-average curve remains constant due to the expression of the weighted-average bound for equal mechanisms, showing a more significant overestimation than the alternative upper bounds. However, it remains robust when these bounds fail to compute (as seen in the plots).  
 
 In our work, we also mention that Chua et al.'s approximation have a faster clock-wall runtime than ours. To remove any bias runtime could have, we also test the scenario where we increase the number of iterations of Chua et al.'s approaches so that their runtime is above ours. We claim that the analogous results hold as confirmed by the "equal-runtime" plots.
 
 #### Main Result 2: Evaluation on the Privacy–Utility–Trust Tradeoff
-
-Our paper claims that when varying the file size linearly, the runtime also
-increases linearly. This claim is reproducible by executing our
-[Experiment 2](#experiment-2-example-name). In this experiment, we change the
-file size linearly, from 2KB to 24KB, at intervals of 2KB each, and we show that
-the runtime also increases linearly, reaching at most 1ms. We report these
-results in "Figure 1a" and "Table 3" (Column 3 or Row 2) of our paper.
-
-
----------
 
 These results correspond to those of Experiment **E2**.
 
@@ -335,28 +120,9 @@ Furthermore, we also claim that the unequal noise parameters generally entails m
 Overall, these results hold across all our databases and query types. 
 
 ### Experiments
-List each experiment to execute to reproduce your results. Describe:
- - How to execute it in detailed steps.
- - What the expected result is.
- - How long it takes to execute in human and compute times (approximately).
- - How much space it consumes on disk (approximately) (omit if <10GB).
- - Which claim and results does it support, and how.
 
 #### Experiment 1: Plots of the Privacy Profiles and Comparison with the State of the Art
-- Time: replace with estimate in human-minutes/hours + compute-minutes/hours.
-- Storage: replace with estimate for disk space used (omit if <10GB).
-
-Provide a short explanation of the experiment and expected results. Describe
-thoroughly the steps to perform the experiment and to collect and organize the
-results as expected from your paper (see example below). Use code segments to
-simplify the workflow, as follows
-
-```bash
-python3 experiment_1.py
-```
-
------------
-- Time: ?????.
+- Time: 13 compute-hours (with parallelization into 30 cores). 
 
 The code that generates all plots can be run using the command:
 ```
@@ -385,8 +151,6 @@ python main.py --folder-name PlotsEqualTime --increase-time-chua True
 Plots and CSV files will then be placed in the folder `PlotsEqualTime`, whose name can be changed in the previous command.
 
 #### Experiment 2: Evaluation on the Privacy–Utility–Trust Tradeoff
-- Time: ?????
-
 The code is split into multiple stages, where each later stage takes as input the output of the previous stage.
 - The first stage precomputes the privacy parameters required for the later stages and actual experiments. 
     - The `find_optimal_sd_*.py` scripts calculate noise parameter artifacts (in `precompute/`) for the tight Gaussian cases (PPC-Tight). 
@@ -406,7 +170,7 @@ For calculating the noise parameters for the PPC-Tight curves, run the following
 ```bash
 python find_optimal_sd_<version>.py
 ```
-By default, we limit each script to a small subset of $k$ values and one privacy level (see e.g. line 16-17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources. However, these scripts are still expected to take multiple hours to complete, even for small subsets of $k$. 
+By default, we limit each script to a small subset of $k$ values and one privacy level (see e.g. line 16–17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources. However, these scripts are still expected to take multiple hours to complete, even for small subsets of $k$. 
 
 For calculating the shuffle noise parameters:
 ```bash
@@ -417,28 +181,11 @@ python precompute_shuffle_dp.py --dataset-sizes 1080 --input-csv optimal_sds_equ
 
 For all other notebooks, start a jupyter server with `jupyter notebook` and visit the link displayed. Afterwards they can be executed as common notebooks (or run via papermill in the terminal).
 
-## Limitations (Required for Functional and Reproduced badges)
-
-Describe which steps, experiments, results, graphs, tables, etc. are _not
-reproducible_ with the provided artifact. Explain why this is not
-included/possible and argue why the artifact should _still_ be evaluated for the
-respective badges.
-
--------
+## Limitations
 
 All plots and results of our paper are reproducible with our artifact. 
 
-## Notes on Reusability (Encouraged for all badges)
-
-First, this section might not apply to your artifacts. Describe how your
-artifact can be used beyond your research paper, e.g., as a general framework.
-The overall goal of artifact evaluation is not only to reproduce and verify your
-research but also to help other researchers to re-use and extend your artifacts.
-Discuss how your artifacts can be adapted to other settings, e.g., more input
-dimensions, other datasets, and other behavior, through replacing individual
-modules and functionality or running more iterations of a specific module.
-
------
+## Notes on Reusability
 
 Experiments **E1** and **E2** can be run with different $\varepsilon$, $\delta$, $k$, and $\sigma_i$ distribution by modifying the source code. In addition, Experiment **E2** can also be run with different databases and query functions, as long as these have a logical division into $k$ parts.
 However, please note that adapting **E2** to different parameters will require a substantial amount of precomputing.
