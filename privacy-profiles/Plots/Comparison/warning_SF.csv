@@ -1,0 +1,581 @@
+Warning messages of Shenfeld and Feldman 2025 for sd=4, k=2, eps=0.25
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=4, k=2, eps=0.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=3, k=4, eps=0.25
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.5, k=6, eps=0.25
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.3, k=8, eps=0.25
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2, k=10, eps=0.25
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=3, k=4, eps=0.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.5, k=6, eps=0.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(0.0003924935229465248) = -0.5000000000371564, target = -0.5, error = -3.7156389076642427e-11, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.3, k=8, eps=0.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=4, k=2, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2, k=10, eps=0.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=3, k=4, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(2.9461010519886405e-09) = -1.0000051269696852, target = -1, error = -5.126969685242955e-06, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.5, k=6, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.3, k=8, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(5.798131685364485e-09) = -1.0000002753852983, target = -1, error = -2.753852983428118e-07, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=4, k=2, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 1.5 is outside of function range [0.03173820179783027, 1.4254632962932352] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2, k=10, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=3, k=4, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 1.5 is outside of function range [0.028956453084608924, 1.4815062727876454] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.5, k=6, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(2e-15) = -1.6194450329293926, target = -1.5, error = -0.11944503292939257, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.3, k=8, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(2e-15) = -1.6360578139046498, target = -1.5, error = -0.13605781390464977, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2, k=10, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(5.075369005355587e-12) = -1.5033071962936622, target = -1.5, error = -0.0033071962936621624, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=4, k=2, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2 is outside of function range [0.03173820179783027, 1.4254632962932352] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=3, k=4, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2 is outside of function range [0.028956453084608924, 1.4815062727876454] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.5, k=6, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2 is outside of function range [0.02850822970831146, 1.6194450329293926] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.3, k=8, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2 is outside of function range [0.025678022311844018, 1.6360578139046498] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=4, k=2, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2.5 is outside of function range [0.03173820179783027, 1.4254632962932352] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2, k=10, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2 is outside of function range [0.028006667885319914, 1.9045086743067672] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=3, k=4, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2.5 is outside of function range [0.028956453084608924, 1.4815062727876454] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.5, k=6, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2.5 is outside of function range [0.02850822970831146, 1.6194450329293926] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2.3, k=8, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2.5 is outside of function range [0.025678022311844018, 1.6360578139046498] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=2, k=10, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Target value 2.5 is outside of function range [0.028006667885319914, 1.9045086743067672] for decreasing function
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(0.01264259021217123) = -1.0000000000077718, target = -1, error = -7.771783216981021e-12, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=3
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=3.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=4
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(3.4278013365248983e-09) = -4.000000007495201, target = -4, error = -7.495200904372723e-09, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=4.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=3
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=1, k=10, eps=5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=3.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=4
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(1.8448576820162202e-05) = -4.0000000000057945, target = -4, error = -5.794476010123617e-12, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=4.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(4.116433897739599e-06) = -4.50000000022069, target = -4.5, error = -2.2069013283498862e-10, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.5, k=1000, eps=5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(9.185005505470929e-07) = -5.000000001779742, target = -5, error = -1.7797416873577276e-09, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=3
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=3.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=4
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(0.00034143793014678814) = -4.000000000002165, target = -4, error = -2.1653789872289053e-12, bound_type = BoundType.LOWER. Adjusting x...
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=4.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.4, k=5000, eps=5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=1
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=1.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=2
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=2.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=3
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=3.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=4
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+[WARNING] Bound not satisfied: f(0.00618547877304321) = -4.00000000002518, target = -4, error = -2.517985819849855e-11, bound_type = BoundType.LOWER. Adjusting x...
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=4.5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+
+Warning messages of Shenfeld and Feldman 2025 for sd=0.35, k=10000, eps=5
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+Potential alpha underflow in remove direction! used alpha: 2 which is the minimal alpha
+
+

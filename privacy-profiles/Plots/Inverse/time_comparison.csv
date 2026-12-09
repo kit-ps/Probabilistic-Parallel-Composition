@@ -1,0 +1,900 @@
+Time for comparison plots (eps=1, delta=3e-05, k=2). 
+            Ours (tight): 0:00:44.917638 (with shaded areas: 0:02:03.108431), 
+            Ours (WA): 0:00:00.000699,
+            Chua et al. (lower): 0:00:00.038295, 
+            Chua et al. (imp. sampl.): 0:00:11.300011 (with shaded areas: 0:00:22.174052), 
+            Chua et al. (ord. stat.): 0:00:08.695538 (with shaded areas: 0:00:17.701043), 
+            Shenfeld and Feldman 2025 (upper): 0:00:58.721272, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.002695,
+            Feldman and Shenfeld 2026 (lower): 0:00:00.387190.
+
+Time for comparison plots (eps=2, delta=3e-05, k=2). 
+            Ours (tight): 0:00:38.801986 (with shaded areas: 0:02:09.698890), 
+            Ours (WA): 0:00:00.000750,
+            Chua et al. (lower): 0:00:00.036093, 
+            Chua et al. (imp. sampl.): 0:00:09.375761 (with shaded areas: 0:00:19.364715), 
+            Chua et al. (ord. stat.): 0:00:09.475941 (with shaded areas: 0:00:20.574001), 
+            Shenfeld and Feldman 2025 (upper): 0:01:16.373424, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.597195,
+            Feldman and Shenfeld 2026 (lower): 0:00:00.594867.
+
+Time for comparison plots (eps=1, delta=3e-05, k=4). 
+            Ours (tight): 0:01:21.038477 (with shaded areas: 0:03:08.740543), 
+            Ours (WA): 0:00:00.000738,
+            Chua et al. (lower): 0:00:00.035521, 
+            Chua et al. (imp. sampl.): 0:00:13.642676 (with shaded areas: 0:00:24.582463), 
+            Chua et al. (ord. stat.): 0:00:14.077317 (with shaded areas: 0:00:30.364248), 
+            Shenfeld and Feldman 2025 (upper): 0:00:44.241449, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.420978,
+            Feldman and Shenfeld 2026 (lower): 0:00:01.894320.
+
+Time for comparison plots (eps=2, delta=3e-05, k=4). 
+            Ours (tight): 0:01:06.977199 (with shaded areas: 0:02:43.514950), 
+            Ours (WA): 0:00:00.000762,
+            Chua et al. (lower): 0:00:00.035371, 
+            Chua et al. (imp. sampl.): 0:00:15.871136 (with shaded areas: 0:00:23.093965), 
+            Chua et al. (ord. stat.): 0:00:19.430806 (with shaded areas: 0:00:32.150013), 
+            Shenfeld and Feldman 2025 (upper): 0:01:19.198292, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.424120,
+            Feldman and Shenfeld 2026 (lower): 0:00:03.218968.
+
+Time for comparison plots (eps=1, delta=3e-05, k=6). 
+            Ours (tight): 0:01:20.495401 (with shaded areas: 0:03:58.505952), 
+            Ours (WA): 0:00:00.000746,
+            Chua et al. (lower): 0:00:00.032680, 
+            Chua et al. (imp. sampl.): 0:00:19.388277 (with shaded areas: 0:00:31.814727), 
+            Chua et al. (ord. stat.): 0:00:18.890749 (with shaded areas: 0:00:43.312531), 
+            Shenfeld and Feldman 2025 (upper): 0:00:53.811924, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.093234,
+            Feldman and Shenfeld 2026 (lower): 0:00:03.813238.
+
+Time for comparison plots (eps=2, delta=3e-05, k=6). 
+            Ours (tight): 0:01:18.691652 (with shaded areas: 0:04:26.748964), 
+            Ours (WA): 0:00:00.000753,
+            Chua et al. (lower): 0:00:00.033008, 
+            Chua et al. (imp. sampl.): 0:00:12.956156 (with shaded areas: 0:00:31.897623), 
+            Chua et al. (ord. stat.): 0:00:29.525040 (with shaded areas: 0:00:52.005496), 
+            Shenfeld and Feldman 2025 (upper): 0:01:15.745150, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.194593,
+            Feldman and Shenfeld 2026 (lower): 0:00:05.625522.
+
+Time for comparison plots (eps=1, delta=3e-05, k=8). 
+            Ours (tight): 0:01:43.047786 (with shaded areas: 0:05:27.817979), 
+            Ours (WA): 0:00:00.000729,
+            Chua et al. (lower): 0:00:00.037732, 
+            Chua et al. (imp. sampl.): 0:00:12.319810 (with shaded areas: 0:00:29.825762), 
+            Chua et al. (ord. stat.): 0:00:22.515929 (with shaded areas: 0:00:53.685115), 
+            Shenfeld and Feldman 2025 (upper): 0:01:04.684171, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.005553,
+            Feldman and Shenfeld 2026 (lower): 0:00:06.039690.
+
+Time for comparison plots (eps=2, delta=3e-05, k=8). 
+            Ours (tight): 0:01:25.167777 (with shaded areas: 0:04:39.850909), 
+            Ours (WA): 0:00:00.000753,
+            Chua et al. (lower): 0:00:00.032003, 
+            Chua et al. (imp. sampl.): 0:00:18.239505 (with shaded areas: 0:00:39.305289), 
+            Chua et al. (ord. stat.): 0:00:21.777116 (with shaded areas: 0:00:49.586053), 
+            Shenfeld and Feldman 2025 (upper): 0:01:25.167058, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.332988,
+            Feldman and Shenfeld 2026 (lower): 0:00:19.846444.
+
+Time for comparison plots (eps=1, delta=3e-05, k=10). 
+            Ours (tight): 0:01:52.847745 (with shaded areas: 0:06:56.897481), 
+            Ours (WA): 0:00:00.000756,
+            Chua et al. (lower): 0:00:00.035656, 
+            Chua et al. (imp. sampl.): 0:00:23.772289 (with shaded areas: 0:00:48.958006), 
+            Chua et al. (ord. stat.): 0:00:48.975381 (with shaded areas: 0:01:07.340665), 
+            Shenfeld and Feldman 2025 (upper): 0:01:14.817520, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.993160,
+            Feldman and Shenfeld 2026 (lower): 0:00:06.782197.
+
+Time for comparison plots (eps=2, delta=3e-05, k=10). 
+            Ours (tight): 0:01:42.106342 (with shaded areas: 0:06:17.866213), 
+            Ours (WA): 0:00:00.000776,
+            Chua et al. (lower): 0:00:00.016940, 
+            Chua et al. (imp. sampl.): 0:00:19.725482 (with shaded areas: 0:00:37.182435), 
+            Chua et al. (ord. stat.): 0:00:30.299414 (with shaded areas: 0:01:07.742440), 
+            Shenfeld and Feldman 2025 (upper): 0:01:44.688193, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.961256,
+            Feldman and Shenfeld 2026 (lower): 0:03:14.948447.
+
+Time for comparison plots (eps=1, delta=3e-05, k=12). 
+            Ours (tight): 0:02:47.802621 (with shaded areas: 0:07:40.755734), 
+            Ours (WA): 0:00:00.000768,
+            Chua et al. (lower): 0:00:00.030990, 
+            Chua et al. (imp. sampl.): 0:00:29.475782 (with shaded areas: 0:00:45.848736), 
+            Chua et al. (ord. stat.): 0:00:48.833967 (with shaded areas: 0:01:39.909890), 
+            Shenfeld and Feldman 2025 (upper): 0:01:44.129395, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.986296,
+            Feldman and Shenfeld 2026 (lower): 0:00:10.300661.
+
+Time for comparison plots (eps=1, delta=3e-05, k=15). 
+            Ours (tight): 0:02:12.692819 (with shaded areas: 0:08:52.664616), 
+            Ours (WA): 0:00:00.000761,
+            Chua et al. (lower): 0:00:00.034923, 
+            Chua et al. (imp. sampl.): 0:00:28.433954 (with shaded areas: 0:00:56.812135), 
+            Chua et al. (ord. stat.): 0:00:43.263815 (with shaded areas: 0:01:47.796990), 
+            Shenfeld and Feldman 2025 (upper): 0:02:13.330915, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.915480,
+            Feldman and Shenfeld 2026 (lower): 0:00:14.704351.
+
+Time for comparison plots (eps=2, delta=3e-05, k=12). 
+            Ours (tight): 0:02:29.225318 (with shaded areas: 0:06:52.539144), 
+            Ours (WA): 0:00:00.000779,
+            Chua et al. (lower): 0:00:00.022302, 
+            Chua et al. (imp. sampl.): 0:00:27.577702 (with shaded areas: 0:00:48.904161), 
+            Chua et al. (ord. stat.): 0:00:53.953814 (with shaded areas: 0:01:33.831200), 
+            Shenfeld and Feldman 2025 (upper): 0:01:57.516390, 
+            Feldman and Shenfeld 2026 (upper): 0:00:03.981415,
+            Feldman and Shenfeld 2026 (lower): 0:04:26.056464.
+
+Time for comparison plots (eps=1, delta=3e-05, k=17). 
+            Ours (tight): 0:03:49.078813 (with shaded areas: 0:10:56.713840), 
+            Ours (WA): 0:00:00.000789,
+            Chua et al. (lower): 0:00:00.035711, 
+            Chua et al. (imp. sampl.): 0:00:36.676069 (with shaded areas: 0:01:12.081432), 
+            Chua et al. (ord. stat.): 0:01:05.539840 (with shaded areas: 0:02:15.914528), 
+            Shenfeld and Feldman 2025 (upper): 0:02:29.121388, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.059662,
+            Feldman and Shenfeld 2026 (lower): 0:00:10.307985.
+
+Time for comparison plots (eps=1, delta=3e-05, k=20). 
+            Ours (tight): 0:03:05.792690 (with shaded areas: 0:11:29.161940), 
+            Ours (WA): 0:00:00.000783,
+            Chua et al. (lower): 0:00:00.033245, 
+            Chua et al. (imp. sampl.): 0:00:20.993737 (with shaded areas: 0:01:02.073184), 
+            Chua et al. (ord. stat.): 0:01:17.279051 (with shaded areas: 0:02:28.937955), 
+            Shenfeld and Feldman 2025 (upper): 0:03:52.705385, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.954367,
+            Feldman and Shenfeld 2026 (lower): 0:00:16.677886.
+
+Time for comparison plots (eps=2, delta=3e-05, k=17). 
+            Ours (tight): 0:03:07.896433 (with shaded areas: 0:09:56.960603), 
+            Ours (WA): 0:00:00.000844,
+            Chua et al. (lower): 0:00:00.028524, 
+            Chua et al. (imp. sampl.): 0:00:29.102574 (with shaded areas: 0:01:05.614849), 
+            Chua et al. (ord. stat.): 0:00:36.305990 (with shaded areas: 0:01:49.732897), 
+            Shenfeld and Feldman 2025 (upper): 0:04:49.017676, 
+            Feldman and Shenfeld 2026 (upper): 0:00:11.083595,
+            Feldman and Shenfeld 2026 (lower): 0:04:07.210055.
+
+Time for comparison plots (eps=1, delta=3e-05, k=23). 
+            Ours (tight): 0:04:46.326320 (with shaded areas: 0:13:13.936450), 
+            Ours (WA): 0:00:00.000753,
+            Chua et al. (lower): 0:00:00.035395, 
+            Chua et al. (imp. sampl.): 0:00:48.514367 (with shaded areas: 0:01:27.967182), 
+            Chua et al. (ord. stat.): 0:01:20.338506 (with shaded areas: 0:02:49.743113), 
+            Shenfeld and Feldman 2025 (upper): 0:04:22.185501, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.908073,
+            Feldman and Shenfeld 2026 (lower): 0:00:22.159469.
+
+Time for comparison plots (eps=2, delta=3e-05, k=20). 
+            Ours (tight): 0:03:38.356686 (with shaded areas: 0:10:46.466575), 
+            Ours (WA): 0:00:00.000799,
+            Chua et al. (lower): 0:00:00.026493, 
+            Chua et al. (imp. sampl.): 0:00:45.435094 (with shaded areas: 0:01:12.830150), 
+            Chua et al. (ord. stat.): 0:01:14.225937 (with shaded areas: 0:02:07.733772), 
+            Shenfeld and Feldman 2025 (upper): 0:05:03.193937, 
+            Feldman and Shenfeld 2026 (upper): 0:00:10.417101,
+            Feldman and Shenfeld 2026 (lower): 0:07:04.806524.
+
+Time for comparison plots (eps=1, delta=3e-05, k=25). 
+            Ours (tight): 0:03:27.171070 (with shaded areas: 0:13:42.628540), 
+            Ours (WA): 0:00:00.000770,
+            Chua et al. (lower): 0:00:00.036279, 
+            Chua et al. (imp. sampl.): 0:00:43.832949 (with shaded areas: 0:01:20.554682), 
+            Chua et al. (ord. stat.): 0:01:17.567348 (with shaded areas: 0:02:59.539032), 
+            Shenfeld and Feldman 2025 (upper): 0:04:40.261792, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.834440,
+            Feldman and Shenfeld 2026 (lower): 0:00:16.109452.
+
+Time for comparison plots (eps=2, delta=3e-05, k=15). 
+            Ours (tight): 0:02:26.155515 (with shaded areas: 0:19:39.552217), 
+            Ours (WA): 0:00:00.000822,
+            Chua et al. (lower): 0:00:00.026821, 
+            Chua et al. (imp. sampl.): 0:00:34.015502 (with shaded areas: 0:01:00.454022), 
+            Chua et al. (ord. stat.): 0:01:09.794396 (with shaded areas: 0:01:36.842718), 
+            Shenfeld and Feldman 2025 (upper): 0:01:50.995231, 
+            Feldman and Shenfeld 2026 (upper): 0:00:04.847725,
+            Feldman and Shenfeld 2026 (lower): 0:06:25.213310.
+
+Time for comparison plots (eps=1, delta=9e-08, k=2). 
+            Ours (tight): 0:00:41.770468 (with shaded areas: 0:02:23.356809), 
+            Ours (WA): 0:00:00.000847,
+            Chua et al. (lower): 0:00:00.031158, 
+            Chua et al. (imp. sampl.): 0:00:11.348959 (with shaded areas: 0:00:22.930190), 
+            Chua et al. (ord. stat.): 0:00:11.072439 (with shaded areas: 0:00:16.808283), 
+            Shenfeld and Feldman 2025 (upper): 0:00:50.254956, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.302437,
+            Feldman and Shenfeld 2026 (lower): 0:00:00.401263.
+
+Time for comparison plots (eps=1, delta=3e-05, k=27). 
+            Ours (tight): 0:04:29.068001 (with shaded areas: 0:13:25.100570), 
+            Ours (WA): 0:00:00.000812,
+            Chua et al. (lower): 0:00:00.036628, 
+            Chua et al. (imp. sampl.): 0:00:32.292634 (with shaded areas: 0:01:19.623908), 
+            Chua et al. (ord. stat.): 0:00:52.667030 (with shaded areas: 0:02:45.518228), 
+            Shenfeld and Feldman 2025 (upper): 0:04:20.218618, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.753717,
+            Feldman and Shenfeld 2026 (lower): 0:00:26.572466.
+
+Time for comparison plots (eps=2, delta=9e-08, k=2). 
+            Ours (tight): 0:00:50.800151 (with shaded areas: 0:02:19.114989), 
+            Ours (WA): 0:00:00.000821,
+            Chua et al. (lower): 0:00:00.041258, 
+            Chua et al. (imp. sampl.): 0:00:10.761364 (with shaded areas: 0:00:21.902632), 
+            Chua et al. (ord. stat.): 0:00:13.267206 (with shaded areas: 0:00:19.071914), 
+            Shenfeld and Feldman 2025 (upper): 0:01:13.066021, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.307208,
+            Feldman and Shenfeld 2026 (lower): 0:00:00.511731.
+
+Time for comparison plots (eps=2, delta=3e-05, k=23). 
+            Ours (tight): 0:04:31.955822 (with shaded areas: 0:10:59.388438), 
+            Ours (WA): 0:00:00.000826,
+            Chua et al. (lower): 0:00:00.030109, 
+            Chua et al. (imp. sampl.): 0:00:46.296138 (with shaded areas: 0:01:30.153027), 
+            Chua et al. (ord. stat.): 0:01:23.304175 (with shaded areas: 0:02:16.349319), 
+            Shenfeld and Feldman 2025 (upper): 0:05:23.360864, 
+            Feldman and Shenfeld 2026 (upper): 0:00:11.248629,
+            Feldman and Shenfeld 2026 (lower): 0:09:33.160884.
+
+Time for comparison plots (eps=1, delta=9e-08, k=4). 
+            Ours (tight): 0:01:04.443321 (with shaded areas: 0:03:31.262038), 
+            Ours (WA): 0:00:00.000821,
+            Chua et al. (lower): 0:00:00.036361, 
+            Chua et al. (imp. sampl.): 0:00:10.120161 (with shaded areas: 0:00:23.380766), 
+            Chua et al. (ord. stat.): 0:00:21.043796 (with shaded areas: 0:00:30.809601), 
+            Shenfeld and Feldman 2025 (upper): 0:00:43.373330, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.413218,
+            Feldman and Shenfeld 2026 (lower): 0:00:01.492441.
+
+Time for comparison plots (eps=2, delta=9e-08, k=4). 
+            Ours (tight): 0:01:06.366266 (with shaded areas: 0:03:23.026052), 
+            Ours (WA): 0:00:00.000781,
+            Chua et al. (lower): 0:00:00.030857, 
+            Chua et al. (imp. sampl.): 0:00:16.505773 (with shaded areas: 0:00:31.103183), 
+            Chua et al. (ord. stat.): 0:00:18.246749 (with shaded areas: 0:00:27.982157), 
+            Shenfeld and Feldman 2025 (upper): 0:01:06.958996, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.652833,
+            Feldman and Shenfeld 2026 (lower): 0:00:01.792088.
+
+Time for comparison plots (eps=1, delta=9e-08, k=6). 
+            Ours (tight): 0:01:18.778383 (with shaded areas: 0:04:01.965665), 
+            Ours (WA): 0:00:00.000806,
+            Chua et al. (lower): 0:00:00.038757, 
+            Chua et al. (imp. sampl.): 0:00:18.075335 (with shaded areas: 0:00:25.442711), 
+            Chua et al. (ord. stat.): 0:00:25.721021 (with shaded areas: 0:00:39.136759), 
+            Shenfeld and Feldman 2025 (upper): 0:00:50.468244, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.104700,
+            Feldman and Shenfeld 2026 (lower): 0:00:02.502687.
+
+Time for comparison plots (eps=2, delta=9e-08, k=6). 
+            Ours (tight): 0:01:35.679360 (with shaded areas: 0:04:14.662734), 
+            Ours (WA): 0:00:00.000802,
+            Chua et al. (lower): 0:00:00.036208, 
+            Chua et al. (imp. sampl.): 0:00:18.723443 (with shaded areas: 0:00:38.636783), 
+            Chua et al. (ord. stat.): 0:00:18.939227 (with shaded areas: 0:00:32.205360), 
+            Shenfeld and Feldman 2025 (upper): 0:01:18.973690, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.401101,
+            Feldman and Shenfeld 2026 (lower): 0:00:04.268142.
+
+Time for comparison plots (eps=1, delta=9e-08, k=8). 
+            Ours (tight): 0:01:55.987730 (with shaded areas: 0:05:41.244589), 
+            Ours (WA): 0:00:00.000792,
+            Chua et al. (lower): 0:00:00.040402, 
+            Chua et al. (imp. sampl.): 0:00:22.640240 (with shaded areas: 0:00:31.373661), 
+            Chua et al. (ord. stat.): 0:00:24.554093 (with shaded areas: 0:00:41.714372), 
+            Shenfeld and Feldman 2025 (upper): 0:00:51.065158, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.964611,
+            Feldman and Shenfeld 2026 (lower): 0:00:04.825635.
+
+Time for comparison plots (eps=2, delta=9e-08, k=8). 
+            Ours (tight): 0:01:50.060532 (with shaded areas: 0:05:32.155323), 
+            Ours (WA): 0:00:00.000809,
+            Chua et al. (lower): 0:00:00.035568, 
+            Chua et al. (imp. sampl.): 0:00:23.373853 (with shaded areas: 0:00:49.446773), 
+            Chua et al. (ord. stat.): 0:00:38.764956 (with shaded areas: 0:00:56.105706), 
+            Shenfeld and Feldman 2025 (upper): 0:01:14.593749, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.539147,
+            Feldman and Shenfeld 2026 (lower): 0:00:06.846958.
+
+Time for comparison plots (eps=1, delta=9e-08, k=10). 
+            Ours (tight): 0:02:25.416697 (with shaded areas: 0:07:08.812241), 
+            Ours (WA): 0:00:00.000805,
+            Chua et al. (lower): 0:00:00.041068, 
+            Chua et al. (imp. sampl.): 0:00:23.837331 (with shaded areas: 0:00:33.559186), 
+            Chua et al. (ord. stat.): 0:00:42.988488 (with shaded areas: 0:01:05.248844), 
+            Shenfeld and Feldman 2025 (upper): 0:01:20.497839, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.908531,
+            Feldman and Shenfeld 2026 (lower): 0:00:05.950276.
+
+Time for comparison plots (eps=2, delta=9e-08, k=10). 
+            Ours (tight): 0:02:14.452595 (with shaded areas: 0:06:25.644288), 
+            Ours (WA): 0:00:00.000828,
+            Chua et al. (lower): 0:00:00.036052, 
+            Chua et al. (imp. sampl.): 0:00:23.966061 (with shaded areas: 0:00:49.017026), 
+            Chua et al. (ord. stat.): 0:00:21.924021 (with shaded areas: 0:00:43.584517), 
+            Shenfeld and Feldman 2025 (upper): 0:01:40.000668, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.499096,
+            Feldman and Shenfeld 2026 (lower): 0:00:08.438655.
+
+Time for comparison plots (eps=1, delta=9e-08, k=12). 
+            Ours (tight): 0:02:36.731635 (with shaded areas: 0:07:04.855159), 
+            Ours (WA): 0:00:00.000829,
+            Chua et al. (lower): 0:00:00.037146, 
+            Chua et al. (imp. sampl.): 0:00:26.214310 (with shaded areas: 0:00:37.237894), 
+            Chua et al. (ord. stat.): 0:00:39.027952 (with shaded areas: 0:01:04.705237), 
+            Shenfeld and Feldman 2025 (upper): 0:01:37.987629, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.947787,
+            Feldman and Shenfeld 2026 (lower): 0:00:10.063812.
+
+Time for comparison plots (eps=1, delta=9e-08, k=15). 
+            Ours (tight): 0:03:07.001461 (with shaded areas: 0:07:41.064349), 
+            Ours (WA): 0:00:00.000811,
+            Chua et al. (lower): 0:00:00.030196, 
+            Chua et al. (imp. sampl.): 0:00:32.515864 (with shaded areas: 0:00:45.355113), 
+            Chua et al. (ord. stat.): 0:00:50.123837 (with shaded areas: 0:01:22.451280), 
+            Shenfeld and Feldman 2025 (upper): 0:02:08.419406, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.993560,
+            Feldman and Shenfeld 2026 (lower): 0:00:10.797624.
+
+Time for comparison plots (eps=2, delta=9e-08, k=12). 
+            Ours (tight): 0:02:50.482066 (with shaded areas: 0:08:25.564555), 
+            Ours (WA): 0:00:00.000841,
+            Chua et al. (lower): 0:00:00.037523, 
+            Chua et al. (imp. sampl.): 0:00:16.834791 (with shaded areas: 0:00:28.925900), 
+            Chua et al. (ord. stat.): 0:00:39.364742 (with shaded areas: 0:01:05.990971), 
+            Shenfeld and Feldman 2025 (upper): 0:02:00.183949, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.773359,
+            Feldman and Shenfeld 2026 (lower): 0:00:12.990053.
+
+Time for comparison plots (eps=2, delta=3e-05, k=27). 
+            Ours (tight): 0:04:42.547938 (with shaded areas: 0:14:05.454631), 
+            Ours (WA): 0:00:00.000829,
+            Chua et al. (lower): 0:00:00.030496, 
+            Chua et al. (imp. sampl.): 0:00:48.089202 (with shaded areas: 0:01:28.601340), 
+            Chua et al. (ord. stat.): 0:00:55.119570 (with shaded areas: 0:02:29.938415), 
+            Shenfeld and Feldman 2025 (upper): 0:05:41.443772, 
+            Feldman and Shenfeld 2026 (upper): 0:00:10.529689,
+            Feldman and Shenfeld 2026 (lower): 0:09:14.875505.
+
+Time for comparison plots (eps=1, delta=9e-08, k=17). 
+            Ours (tight): 0:03:04.447858 (with shaded areas: 0:08:05.206747), 
+            Ours (WA): 0:00:00.000859,
+            Chua et al. (lower): 0:00:00.039645, 
+            Chua et al. (imp. sampl.): 0:00:30.215502 (with shaded areas: 0:00:44.468451), 
+            Chua et al. (ord. stat.): 0:00:58.854297 (with shaded areas: 0:01:34.438714), 
+            Shenfeld and Feldman 2025 (upper): 0:02:20.981933, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.652406,
+            Feldman and Shenfeld 2026 (lower): 0:00:07.933653.
+
+Time for comparison plots (eps=2, delta=9e-08, k=15). 
+            Ours (tight): 0:03:11.952332 (with shaded areas: 0:09:17.961765), 
+            Ours (WA): 0:00:00.000899,
+            Chua et al. (lower): 0:00:00.037173, 
+            Chua et al. (imp. sampl.): 0:00:16.829666 (with shaded areas: 0:00:30.432774), 
+            Chua et al. (ord. stat.): 0:01:04.013320 (with shaded areas: 0:01:35.746987), 
+            Shenfeld and Feldman 2025 (upper): 0:02:26.318872, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.587692,
+            Feldman and Shenfeld 2026 (lower): 0:00:23.297352.
+
+Time for comparison plots (eps=2, delta=9e-08, k=17). 
+            Ours (tight): 0:03:28.456999 (with shaded areas: 0:09:45.202787), 
+            Ours (WA): 0:00:00.000864,
+            Chua et al. (lower): 0:00:00.034155, 
+            Chua et al. (imp. sampl.): 0:00:37.046972 (with shaded areas: 0:00:51.975836), 
+            Chua et al. (ord. stat.): 0:01:12.912075 (with shaded areas: 0:01:48.385770), 
+            Shenfeld and Feldman 2025 (upper): 0:02:43.859783, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.579722,
+            Feldman and Shenfeld 2026 (lower): 0:00:14.457821.
+
+Time for comparison plots (eps=1, delta=9e-08, k=20). 
+            Ours (tight): 0:03:25.552457 (with shaded areas: 0:08:53.003827), 
+            Ours (WA): 0:00:00.000907,
+            Chua et al. (lower): 0:00:00.039516, 
+            Chua et al. (imp. sampl.): 0:00:33.302016 (with shaded areas: 0:00:48.013278), 
+            Chua et al. (ord. stat.): 0:00:54.685586 (with shaded areas: 0:01:35.946802), 
+            Shenfeld and Feldman 2025 (upper): 0:03:38.989406, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.916811,
+            Feldman and Shenfeld 2026 (lower): 0:00:17.265633.
+
+Time for comparison plots (eps=2, delta=3e-05, k=50). 
+            Ours (tight): 0:09:23.925479 (with shaded areas: 0:17:43.597472), 
+            Ours (WA): 0:00:00.000870,
+            Chua et al. (lower): 0:00:00.029676, 
+            Chua et al. (imp. sampl.): 0:01:18.354252 (with shaded areas: 0:02:36.646220), 
+            Chua et al. (ord. stat.): 0:02:56.842151 (with shaded areas: 0:04:40.973347), 
+            Shenfeld and Feldman 2025 (upper): 0:06:00.271982, 
+            Feldman and Shenfeld 2026 (upper): 0:00:07.158936,
+            Feldman and Shenfeld 2026 (lower): 0:11:13.669228.
+
+Time for comparison plots (eps=2, delta=3e-05, k=25). 
+            Ours (tight): 0:03:50.117445 (with shaded areas: 0:33:35.440532), 
+            Ours (WA): 0:00:00.000930,
+            Chua et al. (lower): 0:00:00.031552, 
+            Chua et al. (imp. sampl.): 0:00:49.226580 (with shaded areas: 0:01:30.318497), 
+            Chua et al. (ord. stat.): 0:01:35.268090 (with shaded areas: 0:03:02.898253), 
+            Shenfeld and Feldman 2025 (upper): 0:05:33.202085, 
+            Feldman and Shenfeld 2026 (upper): 0:00:09.390085,
+            Feldman and Shenfeld 2026 (lower): 0:06:23.550393.
+
+Time for comparison plots (eps=2, delta=9e-08, k=20). 
+            Ours (tight): 0:04:11.299718 (with shaded areas: 0:12:47.097269), 
+            Ours (WA): 0:00:00.000832,
+            Chua et al. (lower): 0:00:00.037804, 
+            Chua et al. (imp. sampl.): 0:00:42.579263 (with shaded areas: 0:00:58.113989), 
+            Chua et al. (ord. stat.): 0:01:29.086284 (with shaded areas: 0:02:11.105782), 
+            Shenfeld and Feldman 2025 (upper): 0:04:02.955477, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.731238,
+            Feldman and Shenfeld 2026 (lower): 0:00:20.346060.
+
+Time for comparison plots (eps=1, delta=9e-08, k=23). 
+            Ours (tight): 0:05:14.694808 (with shaded areas: 0:13:32.032719), 
+            Ours (WA): 0:00:00.000859,
+            Chua et al. (lower): 0:00:00.039245, 
+            Chua et al. (imp. sampl.): 0:00:37.158013 (with shaded areas: 0:00:52.585693), 
+            Chua et al. (ord. stat.): 0:01:14.953356 (with shaded areas: 0:02:02.126702), 
+            Shenfeld and Feldman 2025 (upper): 0:04:19.197932, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.906160,
+            Feldman and Shenfeld 2026 (lower): 0:00:20.204439.
+
+Time for comparison plots (eps=1, delta=1e-09, k=2). 
+            Ours (tight): 0:00:54.771942 (with shaded areas: 0:02:35.142423), 
+            Ours (WA): 0:00:00.000564,
+            Chua et al. (lower): 0:00:00.039106, 
+            Chua et al. (imp. sampl.): 0:00:12.385998 (with shaded areas: 0:00:20.356158), 
+            Chua et al. (ord. stat.): 0:00:06.619940 (with shaded areas: 0:00:12.195487), 
+            Shenfeld and Feldman 2025 (upper): 0:00:51.201576, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.230820,
+            Feldman and Shenfeld 2026 (lower): 0:00:00.383680.
+
+Time for comparison plots (eps=1, delta=3e-05, k=50). 
+            Ours (tight): 0:08:23.453954 (with shaded areas: 0:25:33.766062), 
+            Ours (WA): 0:00:00.000837,
+            Chua et al. (lower): 0:00:00.024761, 
+            Chua et al. (imp. sampl.): 0:01:18.492555 (with shaded areas: 0:02:50.042818), 
+            Chua et al. (ord. stat.): 0:03:35.913511 (with shaded areas: 0:03:53.717712), 
+            Shenfeld and Feldman 2025 (upper): 0:04:22.135770, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.703750,
+            Feldman and Shenfeld 2026 (lower): 0:12:36.370365.
+
+Time for comparison plots (eps=2, delta=1e-09, k=2). 
+            Ours (tight): 0:00:42.980989 (with shaded areas: 0:02:30.702480), 
+            Ours (WA): 0:00:00.000829,
+            Chua et al. (lower): 0:00:00.042749, 
+            Chua et al. (imp. sampl.): 0:00:09.409773 (with shaded areas: 0:00:20.450841), 
+            Chua et al. (ord. stat.): 0:00:06.263530 (with shaded areas: 0:00:11.779980), 
+            Shenfeld and Feldman 2025 (upper): 0:01:11.293948, 
+            Feldman and Shenfeld 2026 (upper): 0:00:02.447643,
+            Feldman and Shenfeld 2026 (lower): 0:00:00.425981.
+
+Time for comparison plots (eps=1, delta=1e-09, k=4). 
+            Ours (tight): 0:01:22.123097 (with shaded areas: 0:03:48.370375), 
+            Ours (WA): 0:00:00.000523,
+            Chua et al. (lower): 0:00:00.053236, 
+            Chua et al. (imp. sampl.): 0:00:13.021314 (with shaded areas: 0:00:19.730136), 
+            Chua et al. (ord. stat.): 0:00:17.691795 (with shaded areas: 0:00:27.387043), 
+            Shenfeld and Feldman 2025 (upper): 0:00:47.100748, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.952695,
+            Feldman and Shenfeld 2026 (lower): 0:00:01.472438.
+
+Time for comparison plots (eps=2, delta=9e-08, k=23). 
+            Ours (tight): 0:04:54.207279 (with shaded areas: 0:13:39.126401), 
+            Ours (WA): 0:00:00.000876,
+            Chua et al. (lower): 0:00:00.036745, 
+            Chua et al. (imp. sampl.): 0:00:40.728471 (with shaded areas: 0:00:58.266228), 
+            Chua et al. (ord. stat.): 0:01:10.877198 (with shaded areas: 0:01:57.941220), 
+            Shenfeld and Feldman 2025 (upper): 0:04:48.977027, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.289973,
+            Feldman and Shenfeld 2026 (lower): 0:00:40.057945.
+
+Time for comparison plots (eps=2, delta=1e-09, k=4). 
+            Ours (tight): 0:00:42.028865 (with shaded areas: 0:02:49.915290), 
+            Ours (WA): 0:00:00.000828,
+            Chua et al. (lower): 0:00:00.042974, 
+            Chua et al. (imp. sampl.): 0:00:16.341161 (with shaded areas: 0:00:30.660615), 
+            Chua et al. (ord. stat.): 0:00:26.116918 (with shaded areas: 0:00:35.746229), 
+            Shenfeld and Feldman 2025 (upper): 0:01:08.305492, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.728316,
+            Feldman and Shenfeld 2026 (lower): 0:00:02.234648.
+
+Time for comparison plots (eps=2, delta=1e-09, k=6). 
+            Ours (tight): 0:01:38.221662 (with shaded areas: 0:04:13.132890), 
+            Ours (WA): 0:00:00.000848,
+            Chua et al. (lower): 0:00:00.037362, 
+            Chua et al. (imp. sampl.): 0:00:12.078700 (with shaded areas: 0:00:19.987998), 
+            Chua et al. (ord. stat.): 0:00:22.559297 (with shaded areas: 0:00:35.615118), 
+            Shenfeld and Feldman 2025 (upper): 0:01:02.102739, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.480891,
+            Feldman and Shenfeld 2026 (lower): 0:00:06.309162.
+
+Time for comparison plots (eps=2, delta=9e-08, k=25). 
+            Ours (tight): 0:05:12.568984 (with shaded areas: 0:14:15.335251), 
+            Ours (WA): 0:00:00.000886,
+            Chua et al. (lower): 0:00:00.037082, 
+            Chua et al. (imp. sampl.): 0:00:38.330411 (with shaded areas: 0:00:55.757478), 
+            Chua et al. (ord. stat.): 0:01:31.389885 (with shaded areas: 0:02:21.568149), 
+            Shenfeld and Feldman 2025 (upper): 0:04:53.056501, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.225105,
+            Feldman and Shenfeld 2026 (lower): 0:00:16.417210.
+
+Time for comparison plots (eps=1, delta=1e-09, k=6). 
+            Ours (tight): 0:01:48.263134 (with shaded areas: 0:05:27.942956), 
+            Ours (WA): 0:00:00.000503,
+            Chua et al. (lower): 0:00:00.041831, 
+            Chua et al. (imp. sampl.): 0:00:15.859960 (with shaded areas: 0:00:23.589092), 
+            Chua et al. (ord. stat.): 0:00:30.840709 (with shaded areas: 0:00:43.922412), 
+            Shenfeld and Feldman 2025 (upper): 0:00:50.694852, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.885257,
+            Feldman and Shenfeld 2026 (lower): 0:00:03.909165.
+
+Time for comparison plots (eps=1, delta=9e-08, k=25). 
+            Ours (tight): 0:05:42.850345 (with shaded areas: 0:16:29.789301), 
+            Ours (WA): 0:00:00.000846,
+            Chua et al. (lower): 0:00:00.038531, 
+            Chua et al. (imp. sampl.): 0:00:53.063884 (with shaded areas: 0:01:09.376230), 
+            Chua et al. (ord. stat.): 0:01:40.696022 (with shaded areas: 0:02:34.789516), 
+            Shenfeld and Feldman 2025 (upper): 0:04:11.487217, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.769276,
+            Feldman and Shenfeld 2026 (lower): 0:00:14.249412.
+
+Time for comparison plots (eps=1, delta=1e-09, k=8). 
+            Ours (tight): 0:01:57.415752 (with shaded areas: 0:05:23.725207), 
+            Ours (WA): 0:00:00.000516,
+            Chua et al. (lower): 0:00:00.036306, 
+            Chua et al. (imp. sampl.): 0:00:25.821671 (with shaded areas: 0:00:35.086200), 
+            Chua et al. (ord. stat.): 0:00:22.557434 (with shaded areas: 0:00:39.520291), 
+            Shenfeld and Feldman 2025 (upper): 0:00:54.652820, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.103836,
+            Feldman and Shenfeld 2026 (lower): 0:00:05.049189.
+
+Time for comparison plots (eps=2, delta=1e-09, k=8). 
+            Ours (tight): 0:02:17.559024 (with shaded areas: 0:05:30.952927), 
+            Ours (WA): 0:00:00.000793,
+            Chua et al. (lower): 0:00:00.039613, 
+            Chua et al. (imp. sampl.): 0:00:19.820516 (with shaded areas: 0:00:29.152396), 
+            Chua et al. (ord. stat.): 0:00:35.784511 (with shaded areas: 0:00:52.686019), 
+            Shenfeld and Feldman 2025 (upper): 0:01:13.675988, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.778078,
+            Feldman and Shenfeld 2026 (lower): 0:00:06.660229.
+
+Time for comparison plots (eps=1, delta=1e-09, k=10). 
+            Ours (tight): 0:01:32.876297 (with shaded areas: 0:05:40.357377), 
+            Ours (WA): 0:00:00.000549,
+            Chua et al. (lower): 0:00:00.042748, 
+            Chua et al. (imp. sampl.): 0:00:29.247013 (with shaded areas: 0:00:39.358375), 
+            Chua et al. (ord. stat.): 0:00:25.989164 (with shaded areas: 0:00:46.942664), 
+            Shenfeld and Feldman 2025 (upper): 0:01:15.688808, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.908007,
+            Feldman and Shenfeld 2026 (lower): 0:00:07.548961.
+
+Time for comparison plots (eps=1, delta=9e-08, k=27). 
+            Ours (tight): 0:05:25.000888 (with shaded areas: 0:16:45.549383), 
+            Ours (WA): 0:00:00.000928,
+            Chua et al. (lower): 0:00:00.038557, 
+            Chua et al. (imp. sampl.): 0:00:34.233570 (with shaded areas: 0:00:50.577403), 
+            Chua et al. (ord. stat.): 0:02:10.250784 (with shaded areas: 0:03:04.513089), 
+            Shenfeld and Feldman 2025 (upper): 0:04:09.523632, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.661534,
+            Feldman and Shenfeld 2026 (lower): 0:00:28.154417.
+
+Time for comparison plots (eps=2, delta=1e-09, k=10). 
+            Ours (tight): 0:01:28.497596 (with shaded areas: 0:05:28.865830), 
+            Ours (WA): 0:00:00.000844,
+            Chua et al. (lower): 0:00:00.037950, 
+            Chua et al. (imp. sampl.): 0:00:26.406338 (with shaded areas: 0:00:37.723029), 
+            Chua et al. (ord. stat.): 0:00:23.812637 (with shaded areas: 0:00:45.351588), 
+            Shenfeld and Feldman 2025 (upper): 0:01:34.838481, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.424862,
+            Feldman and Shenfeld 2026 (lower): 0:00:11.703267.
+
+Time for comparison plots (eps=2, delta=9e-08, k=27). 
+            Ours (tight): 0:06:10.198795 (with shaded areas: 0:17:06.953237), 
+            Ours (WA): 0:00:00.000938,
+            Chua et al. (lower): 0:00:00.036670, 
+            Chua et al. (imp. sampl.): 0:00:51.212990 (with shaded areas: 0:01:08.538569), 
+            Chua et al. (ord. stat.): 0:01:33.711221 (with shaded areas: 0:02:27.949218), 
+            Shenfeld and Feldman 2025 (upper): 0:04:49.909861, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.844325,
+            Feldman and Shenfeld 2026 (lower): 0:00:38.298879.
+
+Time for comparison plots (eps=1, delta=1e-09, k=12). 
+            Ours (tight): 0:02:15.532867 (with shaded areas: 0:08:16.831381), 
+            Ours (WA): 0:00:00.000543,
+            Chua et al. (lower): 0:00:00.039351, 
+            Chua et al. (imp. sampl.): 0:00:28.610807 (with shaded areas: 0:00:40.395464), 
+            Chua et al. (ord. stat.): 0:00:21.973845 (with shaded areas: 0:00:47.067393), 
+            Shenfeld and Feldman 2025 (upper): 0:01:27.291897, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.030565,
+            Feldman and Shenfeld 2026 (lower): 0:00:12.173657.
+
+Time for comparison plots (eps=2, delta=1e-09, k=12). 
+            Ours (tight): 0:02:20.075677 (with shaded areas: 0:07:19.028147), 
+            Ours (WA): 0:00:00.000917,
+            Chua et al. (lower): 0:00:00.039663, 
+            Chua et al. (imp. sampl.): 0:00:34.876328 (with shaded areas: 0:00:46.063561), 
+            Chua et al. (ord. stat.): 0:00:31.145721 (with shaded areas: 0:00:56.430049), 
+            Shenfeld and Feldman 2025 (upper): 0:01:54.174927, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.264976,
+            Feldman and Shenfeld 2026 (lower): 0:00:10.894321.
+
+Time for comparison plots (eps=2, delta=1e-09, k=15). 
+            Ours (tight): 0:03:18.985680 (with shaded areas: 0:09:04.174293), 
+            Ours (WA): 0:00:00.000843,
+            Chua et al. (lower): 0:00:00.037071, 
+            Chua et al. (imp. sampl.): 0:00:33.698505 (with shaded areas: 0:00:46.795402), 
+            Chua et al. (ord. stat.): 0:00:33.620524 (with shaded areas: 0:01:04.539368), 
+            Shenfeld and Feldman 2025 (upper): 0:02:12.831212, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.116646,
+            Feldman and Shenfeld 2026 (lower): 0:00:14.421774.
+
+Time for comparison plots (eps=1, delta=1e-09, k=15). 
+            Ours (tight): 0:03:54.128084 (with shaded areas: 0:10:09.437601), 
+            Ours (WA): 0:00:00.000554,
+            Chua et al. (lower): 0:00:00.040905, 
+            Chua et al. (imp. sampl.): 0:00:25.999135 (with shaded areas: 0:00:39.870969), 
+            Chua et al. (ord. stat.): 0:00:19.596799 (with shaded areas: 0:00:50.037831), 
+            Shenfeld and Feldman 2025 (upper): 0:02:00.147592, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.934544,
+            Feldman and Shenfeld 2026 (lower): 0:00:15.724714.
+
+Time for comparison plots (eps=2, delta=1e-09, k=17). 
+            Ours (tight): 0:01:39.359587 (with shaded areas: 0:09:08.587371), 
+            Ours (WA): 0:00:00.000970,
+            Chua et al. (lower): 0:00:00.031022, 
+            Chua et al. (imp. sampl.): 0:00:39.886648 (with shaded areas: 0:00:54.621432), 
+            Chua et al. (ord. stat.): 0:00:43.954407 (with shaded areas: 0:01:18.161533), 
+            Shenfeld and Feldman 2025 (upper): 0:02:34.304754, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.233942,
+            Feldman and Shenfeld 2026 (lower): 0:00:15.460341.
+
+Time for comparison plots (eps=1, delta=1e-09, k=17). 
+            Ours (tight): 0:03:42.136780 (with shaded areas: 0:10:16.771363), 
+            Ours (WA): 0:00:00.000579,
+            Chua et al. (lower): 0:00:00.038847, 
+            Chua et al. (imp. sampl.): 0:00:41.273725 (with shaded areas: 0:00:55.460071), 
+            Chua et al. (ord. stat.): 0:00:52.961786 (with shaded areas: 0:01:26.846702), 
+            Shenfeld and Feldman 2025 (upper): 0:02:12.469764, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.842568,
+            Feldman and Shenfeld 2026 (lower): 0:00:06.238381.
+
+Time for comparison plots (eps=1, delta=1e-09, k=20). 
+            Ours (tight): 0:03:51.598709 (with shaded areas: 0:11:53.253464), 
+            Ours (WA): 0:00:00.000539,
+            Chua et al. (lower): 0:00:00.039977, 
+            Chua et al. (imp. sampl.): 0:00:19.875757 (with shaded areas: 0:00:35.851590), 
+            Chua et al. (ord. stat.): 0:01:31.253390 (with shaded areas: 0:02:10.003415), 
+            Shenfeld and Feldman 2025 (upper): 0:03:18.803160, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.826893,
+            Feldman and Shenfeld 2026 (lower): 0:00:15.227721.
+
+Time for comparison plots (eps=2, delta=9e-08, k=50). 
+            Ours (tight): 0:05:07.065271 (with shaded areas: 0:13:46.462110), 
+            Ours (WA): 0:00:00.000916,
+            Chua et al. (lower): 0:00:00.026701, 
+            Chua et al. (imp. sampl.): 0:01:40.566863 (with shaded areas: 0:02:17.497166), 
+            Chua et al. (ord. stat.): 0:02:24.950159 (with shaded areas: 0:04:01.708701), 
+            Shenfeld and Feldman 2025 (upper): 0:05:01.760457, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.979407,
+            Feldman and Shenfeld 2026 (lower): 0:12:00.206176.
+
+Time for comparison plots (eps=1, delta=9e-08, k=50). 
+            Ours (tight): 0:10:45.337040 (with shaded areas: 0:28:59.082122), 
+            Ours (WA): 0:00:00.000927,
+            Chua et al. (lower): 0:00:00.034653, 
+            Chua et al. (imp. sampl.): 0:01:24.653956 (with shaded areas: 0:01:59.095713), 
+            Chua et al. (ord. stat.): 0:02:32.129559 (with shaded areas: 0:04:04.262798), 
+            Shenfeld and Feldman 2025 (upper): 0:04:14.975490, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.693205,
+            Feldman and Shenfeld 2026 (lower): 0:00:49.198926.
+
+Time for comparison plots (eps=2, delta=1e-09, k=20). 
+            Ours (tight): 0:04:09.174648 (with shaded areas: 0:12:38.329431), 
+            Ours (WA): 0:00:00.000847,
+            Chua et al. (lower): 0:00:00.039858, 
+            Chua et al. (imp. sampl.): 0:00:45.000995 (with shaded areas: 0:00:59.815524), 
+            Chua et al. (ord. stat.): 0:01:36.964436 (with shaded areas: 0:02:15.368637), 
+            Shenfeld and Feldman 2025 (upper): 0:03:31.946058, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.085042,
+            Feldman and Shenfeld 2026 (lower): 0:00:17.730516.
+
+Time for comparison plots (eps=1, delta=1e-09, k=25). 
+            Ours (tight): 0:03:29.694909 (with shaded areas: 0:12:24.886177), 
+            Ours (WA): 0:00:00.000527,
+            Chua et al. (lower): 0:00:00.031793, 
+            Chua et al. (imp. sampl.): 0:00:30.174446 (with shaded areas: 0:00:48.027068), 
+            Chua et al. (ord. stat.): 0:01:45.154120 (with shaded areas: 0:02:31.870917), 
+            Shenfeld and Feldman 2025 (upper): 0:03:57.658797, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.793951,
+            Feldman and Shenfeld 2026 (lower): 0:00:15.787391.
+
+Time for comparison plots (eps=1, delta=1e-09, k=23). 
+            Ours (tight): 0:04:25.668868 (with shaded areas: 0:13:51.300032), 
+            Ours (WA): 0:00:00.000522,
+            Chua et al. (lower): 0:00:00.034961, 
+            Chua et al. (imp. sampl.): 0:00:51.212477 (with shaded areas: 0:01:06.906922), 
+            Chua et al. (ord. stat.): 0:01:43.324361 (with shaded areas: 0:02:27.456864), 
+            Shenfeld and Feldman 2025 (upper): 0:04:14.566757, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.765599,
+            Feldman and Shenfeld 2026 (lower): 0:00:15.115825.
+
+Time for comparison plots (eps=2, delta=1e-09, k=23). 
+            Ours (tight): 0:04:33.236023 (with shaded areas: 0:13:55.627105), 
+            Ours (WA): 0:00:00.000833,
+            Chua et al. (lower): 0:00:00.035493, 
+            Chua et al. (imp. sampl.): 0:00:43.407674 (with shaded areas: 0:00:58.903192), 
+            Chua et al. (ord. stat.): 0:01:36.610197 (with shaded areas: 0:02:20.605912), 
+            Shenfeld and Feldman 2025 (upper): 0:04:22.660375, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.084809,
+            Feldman and Shenfeld 2026 (lower): 0:00:21.061887.
+
+Time for comparison plots (eps=2, delta=1e-09, k=25). 
+            Ours (tight): 0:05:40.048990 (with shaded areas: 0:14:20.214819), 
+            Ours (WA): 0:00:00.000830,
+            Chua et al. (lower): 0:00:00.035143, 
+            Chua et al. (imp. sampl.): 0:00:50.722073 (with shaded areas: 0:01:07.035363), 
+            Chua et al. (ord. stat.): 0:00:08.517632 (with shaded areas: 0:00:55.430036), 
+            Shenfeld and Feldman 2025 (upper): 0:04:12.488530, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.188549,
+            Feldman and Shenfeld 2026 (lower): 0:00:14.799732.
+
+Time for comparison plots (eps=2, delta=3e-05, k=100). 
+            Ours (tight): 0:10:04.454493 (with shaded areas: 0:31:57.725720), 
+            Ours (WA): 0:00:00.001019,
+            Chua et al. (lower): 0:00:00.030145, 
+            Chua et al. (imp. sampl.): 0:02:40.647506 (with shaded areas: 0:05:17.484085), 
+            Chua et al. (ord. stat.): 0:05:23.932628 (with shaded areas: 0:09:05.975471), 
+            Shenfeld and Feldman 2025 (upper): 0:06:19.462341, 
+            Feldman and Shenfeld 2026 (upper): 0:00:03.434486,
+            Feldman and Shenfeld 2026 (lower): 0:16:31.675555.
+
+Time for comparison plots (eps=2, delta=1e-09, k=27). 
+            Ours (tight): 0:05:30.212646 (with shaded areas: 0:14:26.889460), 
+            Ours (WA): 0:00:00.000878,
+            Chua et al. (lower): 0:00:00.037375, 
+            Chua et al. (imp. sampl.): 0:00:37.355240 (with shaded areas: 0:00:52.500485), 
+            Chua et al. (ord. stat.): 0:00:09.155713 (with shaded areas: 0:00:59.428266), 
+            Shenfeld and Feldman 2025 (upper): 0:04:17.438209, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.090773,
+            Feldman and Shenfeld 2026 (lower): 0:00:34.019709.
+
+Time for comparison plots (eps=1, delta=1e-09, k=27). 
+            Ours (tight): 0:03:43.283779 (with shaded areas: 0:14:57.945320), 
+            Ours (WA): 0:00:00.000569,
+            Chua et al. (lower): 0:00:00.032673, 
+            Chua et al. (imp. sampl.): 0:00:45.111620 (with shaded areas: 0:01:02.344753), 
+            Chua et al. (ord. stat.): 0:01:56.600132 (with shaded areas: 0:02:45.674509), 
+            Shenfeld and Feldman 2025 (upper): 0:04:57.813612, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.763947,
+            Feldman and Shenfeld 2026 (lower): 0:00:17.429408.
+
+Time for comparison plots (eps=1, delta=9e-08, k=100). 
+            Ours (tight): 0:15:50.188922 (with shaded areas: 0:38:48.153982), 
+            Ours (WA): 0:00:00.000960,
+            Chua et al. (lower): 0:00:00.034002, 
+            Chua et al. (imp. sampl.): 0:02:36.482369 (with shaded areas: 0:03:39.443361), 
+            Chua et al. (ord. stat.): 0:00:30.781197 (with shaded areas: 0:03:20.906904), 
+            Shenfeld and Feldman 2025 (upper): 0:04:02.488367, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.086610,
+            Feldman and Shenfeld 2026 (lower): 0:00:40.094429.
+
+Time for comparison plots (eps=2, delta=1e-09, k=50). 
+            Ours (tight): 0:07:27.824068 (with shaded areas: 0:26:09.977871), 
+            Ours (WA): 0:00:00.000856,
+            Chua et al. (lower): 0:00:00.029961, 
+            Chua et al. (imp. sampl.): 0:01:32.620842 (with shaded areas: 0:02:07.286447), 
+            Chua et al. (ord. stat.): 0:01:21.522816 (with shaded areas: 0:02:47.031571), 
+            Shenfeld and Feldman 2025 (upper): 0:05:11.219694, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.053483,
+            Feldman and Shenfeld 2026 (lower): 0:00:38.833385.
+
+Time for comparison plots (eps=1, delta=1e-09, k=50). 
+            Ours (tight): 0:08:07.531263 (with shaded areas: 0:25:06.810778), 
+            Ours (WA): 0:00:00.000539,
+            Chua et al. (lower): 0:00:00.032908, 
+            Chua et al. (imp. sampl.): 0:00:48.145764 (with shaded areas: 0:01:22.928653), 
+            Chua et al. (ord. stat.): 0:03:26.844268 (with shaded areas: 0:04:52.550779), 
+            Shenfeld and Feldman 2025 (upper): 0:07:06.971451, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.695140,
+            Feldman and Shenfeld 2026 (lower): 0:00:18.523488.
+
+Time for comparison plots (eps=1, delta=1e-09, k=100). 
+            Ours (tight): 0:12:58.718285 (with shaded areas: 0:39:32.685819), 
+            Ours (WA): 0:00:00.000632,
+            Chua et al. (lower): 0:00:00.035222, 
+            Chua et al. (imp. sampl.): 0:01:55.423371 (with shaded areas: 0:03:00.395121), 
+            Chua et al. (ord. stat.): 0:02:38.730318 (with shaded areas: 0:05:25.201077), 
+            Shenfeld and Feldman 2025 (upper): 0:07:12.094437, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.098626,
+            Feldman and Shenfeld 2026 (lower): 0:00:58.203342.
+
+Time for comparison plots (eps=2, delta=9e-08, k=100). 
+            Ours (tight): 0:17:35.542090 (with shaded areas: 0:45:41.439217), 
+            Ours (WA): 0:00:00.000937,
+            Chua et al. (lower): 0:00:00.030124, 
+            Chua et al. (imp. sampl.): 0:02:33.296497 (with shaded areas: 0:03:35.302026), 
+            Chua et al. (ord. stat.): 0:03:33.078176 (with shaded areas: 0:06:21.444940), 
+            Shenfeld and Feldman 2025 (upper): 0:05:35.387959, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.394552,
+            Feldman and Shenfeld 2026 (lower): 0:15:30.858692.
+
+Time for comparison plots (eps=2, delta=1e-09, k=100). 
+            Ours (tight): 0:16:38.358057 (with shaded areas: 0:29:52.857709), 
+            Ours (WA): 0:00:00.001014,
+            Chua et al. (lower): 0:00:00.024077, 
+            Chua et al. (imp. sampl.): 0:01:16.340915 (with shaded areas: 0:02:21.747033), 
+            Chua et al. (ord. stat.): 0:03:26.162163 (with shaded areas: 0:06:13.478429), 
+            Shenfeld and Feldman 2025 (upper): 0:05:10.992629, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.922699,
+            Feldman and Shenfeld 2026 (lower): 0:15:36.242270.
+
+Time for comparison plots (eps=1, delta=3e-05, k=100). 
+            Ours (tight): 0:12:22.713619 (with shaded areas: 1:58:57.541385), 
+            Ours (WA): 0:00:00.000862,
+            Chua et al. (lower): 0:00:00.026580, 
+            Chua et al. (imp. sampl.): 0:01:44.115389 (with shaded areas: 0:03:20.804887), 
+            Chua et al. (ord. stat.): 0:03:45.565364 (with shaded areas: 0:09:00.708393), 
+            Shenfeld and Feldman 2025 (upper): 0:04:35.376771, 
+            Feldman and Shenfeld 2026 (upper): 0:00:01.091521,
+            Feldman and Shenfeld 2026 (lower): 0:15:16.552941.
+
+Time for comparison plots (eps=2, delta=3e-05, k=500). 
+            Ours (tight): 1:10:32.694615 (with shaded areas: 2:21:30.964528), 
+            Ours (WA): 0:00:00.001869,
+            Chua et al. (lower): 0:00:00.025666, 
+            Chua et al. (imp. sampl.): 0:11:49.841080 (with shaded areas: 0:24:47.513666), 
+            Chua et al. (ord. stat.): 0:19:37.632349 (with shaded areas: 0:40:30.864310), 
+            Shenfeld and Feldman 2025 (upper): 0:06:07.840423, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.032466,
+            Feldman and Shenfeld 2026 (lower): 0:47:00.173363.
+
+Time for comparison plots (eps=2, delta=9e-08, k=500). 
+            Ours (tight): 1:15:54.759169 (with shaded areas: 2:26:32.036835), 
+            Ours (WA): 0:00:00.001963,
+            Chua et al. (lower): 0:00:00.027696, 
+            Chua et al. (imp. sampl.): 0:10:23.652590 (with shaded areas: 0:15:54.494585), 
+            Chua et al. (ord. stat.): 0:25:07.034825 (with shaded areas: 0:38:00.357484), 
+            Shenfeld and Feldman 2025 (upper): 0:06:01.932109, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.032886,
+            Feldman and Shenfeld 2026 (lower): 0:45:44.054114.
+
+Time for comparison plots (eps=1, delta=3e-05, k=500). 
+            Ours (tight): 1:22:03.608679 (with shaded areas: 4:04:03.833986), 
+            Ours (WA): 0:00:00.001770,
+            Chua et al. (lower): 0:00:00.019828, 
+            Chua et al. (imp. sampl.): 0:10:04.047235 (with shaded areas: 0:20:40.386771), 
+            Chua et al. (ord. stat.): 0:24:02.664667 (with shaded areas: 0:51:04.562106), 
+            Shenfeld and Feldman 2025 (upper): 0:05:37.565947, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.033306,
+            Feldman and Shenfeld 2026 (lower): 0:48:35.272865.
+
+Time for comparison plots (eps=1, delta=9e-08, k=500). 
+            Ours (tight): 1:33:46.024169 (with shaded areas: 3:54:45.678478), 
+            Ours (WA): 0:00:00.002012,
+            Chua et al. (lower): 0:00:00.026753, 
+            Chua et al. (imp. sampl.): 0:14:21.873502 (with shaded areas: 0:19:32.517743), 
+            Chua et al. (ord. stat.): 0:30:10.275005 (with shaded areas: 0:42:58.125770), 
+            Shenfeld and Feldman 2025 (upper): 0:05:30.388614, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.032562,
+            Feldman and Shenfeld 2026 (lower): 0:45:10.369065.
+
+Time for comparison plots (eps=2, delta=3e-05, k=1000). 
+            Ours (tight): 2:54:58.230842 (with shaded areas: 7:27:41.678328), 
+            Ours (WA): 0:00:00.003017,
+            Chua et al. (lower): 0:00:00.022113, 
+            Chua et al. (imp. sampl.): 0:23:51.376364 (with shaded areas: 0:39:48.323733), 
+            Chua et al. (ord. stat.): 0:56:08.353766 (with shaded areas: 1:32:39.915146), 
+            Shenfeld and Feldman 2025 (upper): 0:06:57.319902, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.029989,
+            Feldman and Shenfeld 2026 (lower): 2:00:44.159784.
+
+Time for comparison plots (eps=1, delta=3e-05, k=1000). 
+            Ours (tight): 2:43:40.932402 (with shaded areas: 7:58:14.602059), 
+            Ours (WA): 0:00:00.002874,
+            Chua et al. (lower): 0:00:00.024177, 
+            Chua et al. (imp. sampl.): 0:17:01.965519 (with shaded areas: 0:35:12.341128), 
+            Chua et al. (ord. stat.): 0:43:49.442889 (with shaded areas: 1:25:07.769310), 
+            Shenfeld and Feldman 2025 (upper): 0:04:56.491414, 
+            Feldman and Shenfeld 2026 (upper): 0:00:00.029981,
+            Feldman and Shenfeld 2026 (lower): 2:01:56.524041.
+
