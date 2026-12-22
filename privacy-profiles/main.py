@@ -11,14 +11,14 @@ if len(sys.argv)==1:
 else:
     parser = argparse.ArgumentParser()
     parser.add_argument('--MC-samples', required=False, type=int, default=500_000)
-    parser.add_argument('--increase-time-chua', required=False, type=bool, default=False)
     parser.add_argument('--main-folder-name', required=False, type=str, default="Plots")
+    parser.add_argument('--increase-time-chua', action="store_true")
 
     args = parser.parse_args()
     
     N_MC_samples = args.MC_samples
-    increase_time_chua = args.increase_time_chua
     main_folder_name = args.main_folder_name
+    increase_time_chua = args.increase_time_chua
 
 if __name__ == '__main__':
     freeze_support()

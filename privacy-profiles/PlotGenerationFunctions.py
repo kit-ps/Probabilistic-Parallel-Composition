@@ -279,7 +279,7 @@ def csv_comparison(sd, k, eps, folder_name, csv_file_path, N_MC_samples=500_000,
     if increase_time_chua:
         sample_size = 7*N_MC_samples
         if k>=100:
-            sample_size = 4*sample_size
+            sample_size = 2*sample_size
     else: 
         sample_size = N_MC_samples
 
@@ -306,7 +306,7 @@ def csv_comparison(sd, k, eps, folder_name, csv_file_path, N_MC_samples=500_000,
     if increase_time_chua:
         sample_size = 5*N_MC_samples
         if k>=100:
-            sample_size = 4*sample_size
+            sample_size = 2*sample_size
     else: 
         sample_size = N_MC_samples #As in original code
 
@@ -389,7 +389,7 @@ def csv_comparison(sd, k, eps, folder_name, csv_file_path, N_MC_samples=500_000,
     config_lower = AllocationSchemeConfig(loss_discretization=loss_discretization, tail_truncation=tail_truncation, convolution_method=ConvolutionMethod.GEOM)
     delta_lower = gaussian_allocation_delta_configurable(params=params, config=config_lower, bound_type=BoundType.IS_DOMINATED)
 
-    FS26_lower = delta
+    FS26_lower = delta_lower
 
     end = datetime.datetime.now()
     time_FS2026_lower = end-start
@@ -465,13 +465,13 @@ def plots_comparison(file_path, folder_name):
 
             #Axis limits and legend
             ax.set_yscale('log')
-            ax.legend(title="Gaussian mechanism for $k="+str(k)+"$ and $\\sigma="+str(sd)+"$")
+            ax.legend(title=f"Gaussian mechanism for $k={k}$ and $\\sigma={sd:g}$")
             ax.set(xlabel='$\\varepsilon$',ylabel='$\\delta$')
 
             #Grid lines and size
             plt.grid(True, alpha=0.3)
 
-            plt.savefig(os.path.join(folder_name,"plot_comparison_k="+str(k)+"_sd="+str(sd)+".pdf"), dpi=300, bbox_inches='tight')
+            plt.savefig(os.path.join(folder_name,f"plot_comparison_k={k}_sd={sd:g}.pdf"), dpi=300, bbox_inches='tight')
             plt.close()
 
 
@@ -538,7 +538,7 @@ def csv_comparison_inverse(k, eps, delta, folder_name, csv_file_path, N_MC_sampl
     if increase_time_chua:
         sample_size = 7*N_MC_samples
         if k>=100:
-            sample_size = 4*sample_size
+            sample_size = 2*sample_size
     else: 
         sample_size = N_MC_samples
 
@@ -564,7 +564,7 @@ def csv_comparison_inverse(k, eps, delta, folder_name, csv_file_path, N_MC_sampl
     if increase_time_chua:
         sample_size = 5*N_MC_samples
         if k>=100:
-            sample_size = 4*sample_size
+            sample_size = 2*sample_size
     else: 
         sample_size = N_MC_samples #As in original code
 
@@ -714,7 +714,8 @@ def plots_comparison_inverse(file_path, folder_name):
             #Axis limits and legend
             ax.set_yscale('log')
             ax.set_xscale('log')
-            ax.legend(title="("+str(eps)+","+str(delta)+")-DP Gaussian experiment")
+            delta_label = ticker.ScalarFormatter(useMathText=True).format_data(delta).replace("\\times", "\\cdot")
+            ax.legend(title=f"({eps},$\\,{delta_label}$)-DP Gaussian experiment")
             ax.set(xlabel='$k$',ylabel='$\\sigma$')
             ax.yaxis.set_major_formatter(ticker.ScalarFormatter())
             ax.yaxis.set_minor_formatter(ticker.ScalarFormatter())
@@ -726,5 +727,5 @@ def plots_comparison_inverse(file_path, folder_name):
             #Grid lines and size
             ax.grid(True, alpha=0.3)
 
-            fig.savefig(os.path.join(folder_name,"plot_comparison_eps="+str(eps)+"_delta="+str(delta)+"_k=("+str(list_k[0])+"-"+str(list_k[-1])+").pdf"), dpi=300, bbox_inches='tight')
+            fig.savefig(os.path.join(folder_name,f"plot_comparison_eps={eps}_delta={delta}_k=({list_k[0]}-{list_k[-1]}).pdf"), dpi=300, bbox_inches='tight')
             #plt.close()
