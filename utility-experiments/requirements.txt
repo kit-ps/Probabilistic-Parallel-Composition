@@ -6,3 +6,4 @@ scipy
 jupyter
 notebook
 papermill
+pyreadr

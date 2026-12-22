@@ -71,12 +71,14 @@ pip install -e .
 We use three databases in Experiment **E2** (Experiment **E1** does not use databases). These are:
 - The Adult database was derived from the US Census Bureau’s 1994–1995 Current Population Survey (CPS) can be downloaded from Becker and Kohavi[^5]. We include this database in the repository.
 
-- The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al.[^6]. We do not include the database in this repository due to possible copyright issues, but can be downloaded from the project repository (`CASCrefmicrodata.rda` in the [sdcMicro repository](https://github.com/sdcTools/sdcMicro/blob/master/data/CASCrefmicrodata.rda)) (see also https://sdctools.github.io/sdcMicro/reference/CASCrefmicrodata.html). The file is in *.rda* format, but can be transformed into *.csv* by executing the `censusdatabase.py` file (note that `CASCrefmicrodata.rda` must be downloaded into the same folder): 
+- The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al.[^6]. We do not include the database in this repository due to possible copyright issues, but can be downloaded from the project repository (`CASCrefmicrodata.rda` in the [sdcMicro repository](https://github.com/sdcTools/sdcMicro/blob/master/data/CASCrefmicrodata.rda)) (see also https://sdctools.github.io/sdcMicro/reference/CASCrefmicrodata.html). The file is in *.rda* format, but can be transformed into *.csv* by executing the `censusdatabase.py` file (note that `CASCrefmicrodata.rda` must be downloaded into the `data` folder): 
 ```bash
 python censusdatabase.py
 ```
 
-- The Texas100X database is originally released by the [Texas Department of State Health Services (DSHS)](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection/download-and-purchase-data/texas-inpatient-public-use-data-file-pudf/hospital-discharge-data-public-use-data-file). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can be downloaded following the instructions in the [Texas-100X repository](https://github.com/bargavj/Texas-100X).
+The output `census.csv` database will also be located then in the `data` folder.
+
+- The Texas100X database is originally released by the [Texas Department of State Health Services (DSHS)](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection/download-and-purchase-data/texas-inpatient-public-use-data-file-pudf/hospital-discharge-data-public-use-data-file). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can be downloaded following the instructions in the [Texas-100X repository](https://github.com/bargavj/Texas-100X). To run the experiment with this database, it must be included in the `data` folder.
 
 ### Estimated Time and Storage Consumption
 
