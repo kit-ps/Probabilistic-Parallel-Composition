@@ -183,7 +183,9 @@ The code is split into multiple stages, where each later stage takes as input th
 
 For calculating the noise parameters for the PPC-Tight curves, run the following command with the corresponding `<version>`:
 ```bash
-python find_optimal_sd_<version>.py
+python find_optimal_sd_diff_dirichlet.py
+python find_optimal_sd_diff_geometric.py
+python find_optimal_sd_equal_general.py
 ```
 By default, we limit each script to a small subset of $k$ values and one privacy level (see e.g. line 16–17 in `find_optimal_sd_equal_general.py`). This way, the script can be run for verification, without requiring excessive compute resources. However, these scripts are still expected to take multiple hours to complete, even for small subsets of $k$. 
 
@@ -194,7 +196,13 @@ python precompute_shuffle_dp.py --dataset-sizes 925128 --input-csv optimal_sds_e
 python precompute_shuffle_dp.py --dataset-sizes 1080 --input-csv optimal_sds_equal_census.csv --output-csv optimal_sds_shuffling.csv
 ```
 
-For all other notebooks, start a jupyter server with `jupyter notebook` and visit the link displayed. Afterwards they can be executed as common notebooks (or run via papermill in the terminal).
+After these precalculation, the actual experiments can be executed via the provided notebooks.
+For this notebooks, start a jupyter server with `jupyter notebook` and visit the link displayed. Afterwards they can be executed as common notebooks (or run via papermill in the terminal).
+
+As described above, each stage relies as input on the output of the previous stage, thus, as we provide the precalculated outputs of each stage, the notebooks can be run in arbitrary order. 
+However, the natural order to run would be first `calc_results_adult.ipynb` from start to finish, then `plot_ours.ipynb` and/or `plot_sota.ipynb` with the dataset to be set to "adult" in the second cell (EPS and query values to be chosen as desired from eps=[1, 2] and query=['sum', 'count']). 
+The same can be done for the other datasets independently. 
+
 
 ## Limitations
 
