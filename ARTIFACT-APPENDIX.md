@@ -15,7 +15,6 @@ This artifact is available at [our GitHub repository](https://github.com/kit-ps/
 
 The repository is divided into two experiments (each contained into their specific folder): 
 - **E1** *Plots of the Privacy Profiles and Comparison with the State of the Art* (`privacy-profiles` folder): This code produces the plots in Section 4 and Appendix B of the paper. Parts of this code are based and/or copied from the [Privacy Accounting for DP-SGD with Batch Samplers repository](https://github.com/google-research/google-research/tree/master/dpsgd_batch_sampler_accounting).
-   - Executing `main.py` will generate the plots for Figure 2 and 3 (and Figures 5 to 13 in the appendix).
 - **E2** *Evaluation on the Privacy–Utility–Trust Tradeoff* (`utility-experiments` folder): This code is used to produce all the results and plots for Section 5 and Appendix C of the paper. 
 
 In addition, the repository includes the `ViewPaperPlots.html` file that links the Figures of the paper to the corresponding plot in the repository.
@@ -37,7 +36,7 @@ Experiment **E2** is single-threaded.
 
 We run our code on Ubuntu 24.04. 
 
-Unfortunately, our experiments require two distinct Python environments due to dependencies of the code from related work we integrate. Therefore, we describe in the following how to setup two parallel conda environments, one for **E1-privacy profiles**and one for **E2-utility experiments**.
+Unfortunately, our experiments require two distinct Python environments due to dependencies of the code from related work we integrate. Therefore, we describe in the following how to setup two parallel conda environments, one for **E1-privacy profiles** and one for **E2-utility experiments**.
 
 For our experiments, we work with Conda and its environments. We recommend following their user guide to install Conda [https://docs.conda.io/projects/conda/en/stable/user-guide/index.html](https://docs.conda.io/projects/conda/en/stable/user-guide/index.html).
 
@@ -71,14 +70,14 @@ pip install -e .
 We use three databases in Experiment **E2** (Experiment **E1** does not use databases). These are:
 - The Adult database was derived from the US Census Bureau’s 1994–1995 Current Population Survey (CPS) can be downloaded from Becker and Kohavi[^5]. We include this database in the repository.
 
-- The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al.[^6]. We do not include the database in this repository due to possible copyright issues, but can be downloaded from the project repository (`CASCrefmicrodata.rda` in the [sdcMicro repository](https://github.com/sdcTools/sdcMicro/blob/master/data/CASCrefmicrodata.rda)) (see also https://sdctools.github.io/sdcMicro/reference/CASCrefmicrodata.html). The file is in *.rda* format, but can be transformed into *.csv* by executing the `censusdatabase.py` file (note that `CASCrefmicrodata.rda` must be downloaded into the `data` folder): 
+- The Census database was obtained on July 27, 2000, using the Data Extraction System of the US Bureau of the Census for the Computational Aspects of Statistical Confidentiality (CASC) project, as explained by Brand et al.[^6]. We do not include the database in this repository due to possible copyright issues, but can be downloaded from the project repository (`CASCrefmicrodata.rda` in the [sdcMicro repository](https://github.com/sdcTools/sdcMicro/blob/master/data/CASCrefmicrodata.rda)) (see also https://sdctools.github.io/sdcMicro/reference/CASCrefmicrodata.html). The file is in *.rda* format, but can be transformed into *.csv* by executing the `censusdatabase.py` file (note that `CASCrefmicrodata.rda` must be downloaded into the `data/census` folder): 
 ```bash
 python censusdatabase.py
 ```
 
-The output `census.csv` database will also be located then in the `data` folder.
+The output `census.csv` database will also be located then in the `data/census` folder.
 
-- The Texas100X database is originally released by the [Texas Department of State Health Services (DSHS)](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection/download-and-purchase-data/texas-inpatient-public-use-data-file-pudf/hospital-discharge-data-public-use-data-file). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can be downloaded following the instructions in the [Texas-100X repository](https://github.com/bargavj/Texas-100X). To run the experiment with this database, it must be included in the `data` folder.
+- The Texas100X database is originally released by the [Texas Department of State Health Services (DSHS)](https://www.dshs.texas.gov/center-health-statistics/texas-health-care-information-collection/download-and-purchase-data/texas-inpatient-public-use-data-file-pudf/hospital-discharge-data-public-use-data-file). We use the version based on the [EvaluatingDPML repository](https://github.com/bargavj/EvaluatingDPML), which can be downloaded following the instructions in the [Texas-100X repository](https://github.com/bargavj/Texas-100X). To run the experiment with this database, it must be included in the `data/Texas-100X` folder.
 
 ### Estimated Time and Storage Consumption
 
@@ -149,9 +148,9 @@ python main.py
 Results are divided into three folders (see also the file `ViewPaperPlots.html` for the correspondence between the repository plots and the figures in the paper):
 * `Plots/PPC` includes all plots of the privacy profile of the probabilistic parallel composition of Laplace and Gaussian mechanisms (Figures 1 and 4–9 of the paper).
 * `Plots/Comparison` includes the CSV file and all plots of the comparison of our aproximation method to compute the privacy profile with the state of the art approaches (Figures 2, 10, and 11 of the paper).
-* `Plots/Inverse` includes the CSV file and all plots of the necessary $\sigma$ to obtain $(\varepsilon,\delta)$-DP with respect to $k$ of state-of-the-art and our approaches (Figure 11 of the paper).
+* `Plots/Inverse` includes the CSV file and all plots of the necessary $\sigma$ to obtain $(\varepsilon,\delta)$-DP with respect to $k$ of state-of-the-art and our approaches (Figure 12 of the paper).
 
-In addition, the `Comparison` and `Inverse` folders include the `time_comparison.txt`, which list the runtimes of each method for each parameters, and `warningSF.txt` that includes the warning messages of Shenfeld and Feldman's upper bound (see Appendix B).
+In addition, the `Comparison` and `Inverse` folders include the `time_comparison.txt`, which list the runtimes of each method for each parameters, and `warning_SF.txt` that includes the warning messages of Shenfeld and Feldman's upper bound (see Appendix B).
 
 The plots show the advantages and limitations of using our approaches and how they compare with the state of the art, following our results in [Main Result 1](#Main-Result-1-Plots-of-the-Privacy-Profiles-and-Comparison-with-the-State-of-the-Art).
 
@@ -179,7 +178,7 @@ The code is split into multiple stages, where each later stage takes as input th
     - There is one notebook for each dataset and each notebook calculates our main experiment results, the comparison to shuffling, large $k$ values (i.e., $k\geq1000$), and the comparison to the state of the art (Figure 13). Each notebook produces multiple result files in `results/`.
     - By default, we configured each `calc_results_*.ipynb` notebook to only compute 5 repetitions to verify the code. However, this will make the results naturally noisy. For the precomputed results in the repository, we ran 100 repetitions. Reproducing these results will take multiple hours, as especially the large K experiments with the large datasets take a significant amount of time to compute. 
     - Thus, we also provide the results we used in our production run and as input for the plots in the paper as `results/*.csv`. 
-- The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. This experiment generates Figures 2 and 13–45 of the paper, which we include in `/fig`. In the `ViewPaperPlots.html` file, we map each file to its corresponding figure. 
+- The `plots_*.ipynb` notebook reads in these result files from the previous stage and produces all figures from Section 5 (and the appendix) and saves them also as *pdf* to `/fig`. The notebook has to be configured by selecting a dataset, privacy level, and query type in the second cell. This experiment generates Figures 3 and 13–45 of the paper, which we include in `/fig`. In the `ViewPaperPlots.html` file, we map each file to its corresponding figure. 
 
 ##### Execution
 
