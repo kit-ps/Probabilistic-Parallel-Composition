@@ -137,7 +137,7 @@ Overall, these results hold across all our databases and query types.
 ### Experiments
 
 #### Experiment 1: Plots of the Privacy Profiles and Comparison with the State of the Art
-- Time: 13 compute-hours (with parallelization into 30 cores). 
+- Time: 15 compute-hours (with parallelization into 30 cores), though there could be a variance of a couple hours due to the randomness of the code.  
 - RAM estimate: Under 300 MB. 
 
 The code that generates all plots can be run using the command:
@@ -145,14 +145,16 @@ The code that generates all plots can be run using the command:
 python main.py
 ```
 
+The terminal shows a progress bar for each task in the code. The runtimes for each task range from a couple seconds to the estimated 15 compute-hours.  
+
 Results are divided into three folders (see also the file `ViewPaperPlots.html` for the correspondence between the repository plots and the figures in the paper):
-* `Plots/PPC` includes all plots of the privacy profile of the probabilistic parallel composition of Laplace and Gaussian mechanisms (Figures 1 and 4–9 of the paper).
-* `Plots/Comparison` includes the CSV file and all plots of the comparison of our aproximation method to compute the privacy profile with the state of the art approaches (Figures 2, 10, and 11 of the paper).
-* `Plots/Inverse` includes the CSV file and all plots of the necessary $\sigma$ to obtain $(\varepsilon,\delta)$-DP with respect to $k$ of state-of-the-art and our approaches (Figure 12 of the paper).
+* `Plots/PPC` includes all plots of the privacy profile of the probabilistic parallel composition of Laplace and Gaussian mechanisms (Figures 1 and 4–9 of the paper). Plots are printed as soon as the corresponding task finishes, which is usually a couple minutes. 
+* `Plots/Comparison` includes the CSV file and all plots of the comparison of our aproximation method to compute the privacy profile with the state of the art approaches (Figures 2, 10, and 11 of the paper). Plots are generated at the end of the execution.
+* `Plots/Inverse` includes the CSV file and all plots of the necessary $\sigma$ to obtain $(\varepsilon,\delta)$-DP with respect to $k$ of state-of-the-art and our approaches (Figure 12 of the paper). Plots are generated at the end of the execution. 
 
-In addition, the `Comparison` and `Inverse` folders include the `time_comparison.txt`, which list the runtimes of each method for each parameters, and `warning_SF.txt` that includes the warning messages of Shenfeld and Feldman's upper bound (see Appendix B).
+In addition, the `Comparison` and `Inverse` folders include the `time_comparison.txt`, which list the runtimes of each method for each parameters, and `warning_SF.txt` that includes the warning messages of Shenfeld and Feldman's upper bound (see Appendix B). These update while the execution is running.
 
-The plots show the advantages and limitations of using our approaches and how they compare with the state of the art, following our results in [Main Result 1](#Main-Result-1-Plots-of-the-Privacy-Profiles-and-Comparison-with-the-State-of-the-Art).
+We include the plots used in the paper in the repository. The plots show the advantages and limitations of using our approaches and how they compare with the state of the art, following our results in [Main Result 1](#Main-Result-1-Plots-of-the-Privacy-Profiles-and-Comparison-with-the-State-of-the-Art). We note that running the code again generates other plots due to the code randomness, and the plots might suffer catastrophic failures at different points.  
 
 In addition, the number of samples used number for the importance sampling and order statistics methods (default: `500_000`) can be changed with the command:
 ```bash

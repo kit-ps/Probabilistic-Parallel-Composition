@@ -57,7 +57,7 @@ if __name__ == "__main__":
     def update_pbar(*args):
         pbar.update(1)    
 
-    with Pool(N_CORES) as p:        
+    with Pool(N_CORES) as p:
         ######## Privacy Profiles
 
         epsilons = np.array([0.25,0.5,1,1.5,2,3,4,5])
