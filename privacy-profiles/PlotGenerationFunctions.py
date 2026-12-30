@@ -74,6 +74,7 @@ def plot_gaussian_k(sd, list_k, epsilons, folder_name, N_MC_samples=500_000):
     plt.close()
 
 
+
 def plot_gaussian_sd(list_sd, k, epsilons, folder_name, weights_noise=None, title_add_on="", N_MC_samples=500_000):
     if weights_noise==None:
         weights_noise = [1]*k
@@ -648,9 +649,6 @@ def csv_comparison_inverse(k, eps, delta, folder_name, csv_file_path, N_MC_sampl
 
     with open(csv_file_path,"a") as file:
         print(f"{eps},{delta},{k},{PPC_MC},{PPC_MC_Lower},{PPC_MC_Upper},{PPC_WA},{BnB_Lower},{BnB_MC},{BnB_MC_Upper},{BnB_OS},{BnB_OS_Upper},{SF25},{FS26_upper},{FS26_lower}", file=file)
-
-    #return [eps, delta, k, PPC_MC, PPC_MC_Lower, PPC_MC_Upper, PPC_WA, BnB_Lower, BnB_MC, BnB_MC_Upper, BnB_OS, BnB_OS_Upper, SF25, FS26_upper, FS26_lower]
-
 
 def plots_comparison_inverse(file_path, folder_name):
     df = pd.read_csv(file_path)

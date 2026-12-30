@@ -6,3 +6,4 @@ pandas>=0.10.0
 PLD-accounting>=2.0
 random_allocation>=1.0.5
 scipy==1.18.1
+tqdm==4.70.2
